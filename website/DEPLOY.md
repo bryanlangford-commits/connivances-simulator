@@ -226,6 +226,14 @@ The domain `bryan-langford.com` is registered and its Route 53 hosted zone was
 created automatically at registration, so you can skip straight to the AWS
 resources. Files live in `website/portfolio/`.
 
+> **PROVISIONED 2026-11-21 and live.** The one-time setup (P1 through P4) is
+> done. You only need Part P5 from here on. Key values:
+> - Bucket: `s3://bryan-langford.com`
+> - CloudFront distribution ID: `EUE5P893NAF3H`
+> - CloudFront domain: `dxvk3db2rjr5q.cloudfront.net`
+> - Hosted zone ID: `Z10076981TJGFHD98U1GY`
+> - ACM cert ARN: `arn:aws:acm:us-east-1:966239516407:certificate/54c0cac5-b882-49d0-98af-9481f6dc6425`
+
 ### P1. Bucket (private)
 
 ```powershell
@@ -267,7 +275,7 @@ path, so it runs from any PowerShell window:
 
 ```powershell
 aws s3 sync "C:\Work\claude code\Connivances_Visual_Studios\website\portfolio" s3://bryan-langford.com --delete --cache-control "public,max-age=300"
-aws cloudfront create-invalidation --distribution-id <PORTFOLIO_DISTRIBUTION_ID> --paths "/*"
+aws cloudfront create-invalidation --distribution-id EUE5P893NAF3H --paths "/*"
 ```
 
 The portfolio folder holds `index.html` and the resume PDF. When you add a
