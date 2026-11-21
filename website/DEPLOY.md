@@ -161,14 +161,24 @@ Not a blocker. The site works fine as-is; this is polish.
 
 ## Part C: Routine deploy (every time you update the site)
 
-This is the loop you will actually use. From the repo root:
+You have two ways to push an update. Use whichever you like.
+
+**Option 1: keep doing what you already do.** Open the S3 bucket in the AWS
+console and upload the contents of `website\connivances\` (the `index.html` and
+the `img` folder). That still works. Its only downsides: it does not remove
+files you deleted locally, and it does not refresh the CloudFront cache, so you
+may need to wait or run the invalidation command below yourself.
+
+**Option 2: the one-command sync (faster, handles deletes + cache).** The path
+below is the full absolute path to the folder, so you can paste this into any
+PowerShell window and it works no matter what folder you are in:
 
 ```powershell
-aws s3 sync "website/connivances/" s3://connivances.com --delete --cache-control "public,max-age=300"
+aws s3 sync "C:\Work\claude code\Connivances_Visual_Studios\website\connivances" s3://connivances.com --delete --cache-control "public,max-age=300"
 ```
 
-Then invalidate the CloudFront cache so viewers get the new version now instead
-of waiting for the edge cache to expire:
+Then refresh the CloudFront cache so visitors see the new version right away
+instead of waiting for the edge cache to expire:
 
 ```powershell
 aws cloudfront create-invalidation --distribution-id <DISTRIBUTION_ID> --paths "/*"
@@ -176,18 +186,18 @@ aws cloudfront create-invalidation --distribution-id <DISTRIBUTION_ID> --paths "
 
 That is it. Changes are live within a minute or two.
 
-> `--delete` removes files from S3 that no longer exist locally, keeping the
-> bucket an exact mirror of `website/connivances/`. Drop it if you ever want to
-> leave stale files in place.
+> `--delete` removes files from S3 that no longer exist in your local folder,
+> keeping the bucket an exact mirror of `website\connivances`. Drop that flag if
+> you ever want to leave old files in place.
 
 ### Optional: longer cache for images, short cache for HTML
 
-Images rarely change; HTML changes often. If you want browsers to cache art
+Images rarely change; HTML changes often. If you want browsers to cache the art
 hard but always re-check the page, run two syncs instead of one:
 
 ```powershell
-aws s3 sync "website/connivances/img/" s3://connivances.com/img --cache-control "public,max-age=604800"
-aws s3 sync "website/connivances/" s3://connivances.com --exclude "img/*" --delete --cache-control "public,max-age=300"
+aws s3 sync "C:\Work\claude code\Connivances_Visual_Studios\website\connivances\img" s3://connivances.com/img --cache-control "public,max-age=604800"
+aws s3 sync "C:\Work\claude code\Connivances_Visual_Studios\website\connivances" s3://connivances.com --exclude "img/*" --delete --cache-control "public,max-age=300"
 ```
 
 ---
@@ -252,14 +262,18 @@ new CloudFront distribution:
 
 ### P5. Routine deploy (portfolio)
 
+Same two options as Part C (console upload, or the sync below). Full absolute
+path, so it runs from any PowerShell window:
+
 ```powershell
-aws s3 sync "website/portfolio/" s3://bryan-langford.com --delete --cache-control "public,max-age=300"
+aws s3 sync "C:\Work\claude code\Connivances_Visual_Studios\website\portfolio" s3://bryan-langford.com --delete --cache-control "public,max-age=300"
 aws cloudfront create-invalidation --distribution-id <PORTFOLIO_DISTRIBUTION_ID> --paths "/*"
 ```
 
-The portfolio currently has no `img/` folder. When you add a headshot or other
-assets, drop them in `website/portfolio/img/` and the same sync publishes them.
+The portfolio folder holds `index.html` and the resume PDF. When you add a
+headshot or other assets, drop them in `website\portfolio\img\` and the same
+sync publishes them.
 
-> Reminder: the portfolio page still has placeholder content (resume PDF,
-> project list, bio, email, LinkedIn). Fill those in before the first real
-> deploy, or deploy a "coming soon" version intentionally.
+> Reminder: the portfolio still has a couple of open items (headshot, final
+> email choice). Fill those in before the first real deploy, or deploy an
+> intentional early version.
