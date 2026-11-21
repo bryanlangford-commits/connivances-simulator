@@ -31,10 +31,43 @@ the site with **Ctrl+F5**. Done.
 
 ---
 
-## Game site: connivances.com (NOT deployed yet)
+## Game site: connivances.com (LIVE)
 
-When it goes live it gets its own two commands, same shape, different bucket
-and distribution. See `DEPLOY.md` Part A to stand it up the first time.
+File: `website\connivances\index.html` (and the `img` folder beside it).
+
+Same loop, different bucket and distribution:
+
+```powershell
+aws s3 sync "C:\Work\claude code\Connivances_Visual_Studios\website\connivances" s3://connivances.com --delete --cache-control "public,max-age=300"
+```
+
+```powershell
+aws cloudfront create-invalidation --distribution-id E2AZVCUXHXEUSZ --paths "/*"
+```
+
+Then wait about a minute and hard-refresh https://connivances.com with Ctrl+F5.
+
+### The playable prototype at /play/
+
+The "Play the prototype" buttons point at `/play/index.html`, which is a
+published copy of the simulator. It is two files inside the site folder:
+`website\connivances\play\index.html` (the self-contained sim) and
+`website\connivances\play\cards.js` (the card data). Because they live inside
+`website\connivances`, the normal deploy sync above publishes them and keeps
+them safe from `--delete`.
+
+To refresh the prototype after the sim changes, recopy both files from the
+`simulator` folder and re-run the two commands above:
+
+```powershell
+Copy-Item "C:\Work\claude code\Connivances_Visual_Studios\simulator\index.html" "C:\Work\claude code\Connivances_Visual_Studios\website\connivances\play\index.html" -Force
+Copy-Item "C:\Work\claude code\Connivances_Visual_Studios\simulator\cards.js" "C:\Work\claude code\Connivances_Visual_Studios\website\connivances\play\cards.js" -Force
+```
+
+(`simulator\index.html` is the self-contained "EMBED" build with the art baked
+in; it only needs `cards.js` beside it. Hosting the directory alone would not
+work because the S3 origin does not auto-serve `index.html` for a subfolder,
+which is why the buttons point straight at the file.)
 
 ---
 

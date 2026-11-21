@@ -74,7 +74,9 @@
   .btn-ghost:hover{border-color:var(--gold);color:var(--gold-bright)}
 
   /* hero */
-  .hero{position:relative;padding:112px 0 96px;text-align:center;overflow:hidden}
+  .hero{position:relative;min-height:calc(100vh - 62px);min-height:calc(100svh - 62px);
+    display:flex;flex-direction:column;justify-content:center;
+    padding:72px 0 104px;text-align:center;overflow:hidden}
   .hero-bg{position:absolute;inset:0;z-index:0;
     background:url('img/hero_portal.webp') center 34% / cover no-repeat}
   .hero-bg::after{content:"";position:absolute;inset:0;
@@ -97,6 +99,15 @@
   .hero p.lead{max-width:640px;margin:22px auto 0;color:#c7ccd8;font-size:1.06rem}
   .hero .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:34px}
   .hero .platforms{margin-top:26px;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .scroll-cue{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);z-index:2;
+    display:flex;flex-direction:column;align-items:center;gap:7px;
+    color:var(--muted);text-decoration:none;
+    font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;
+    transition:color .2s;animation:cueFloat 2.4s ease-in-out infinite}
+  .scroll-cue:hover{color:var(--gold-bright)}
+  .scroll-cue svg{display:block;opacity:.85}
+  @keyframes cueFloat{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(7px)}}
+  @media(prefers-reduced-motion:reduce){.scroll-cue{animation:none}}
 
   /* section scaffolding */
   section{padding:76px 0;border-top:1px solid var(--line)}
@@ -189,7 +200,7 @@
       <a href="#modes">Modes</a>
       <a href="#follow">Follow</a>
     </nav>
-    <a class="btn btn-gold" href="play/">Play the prototype</a>
+    <a class="btn btn-gold" href="play/index.html">Play the prototype</a>
   </div>
 </header>
 
@@ -206,11 +217,15 @@
       saves you can be turned against you, and that is the whole point.
     </p>
     <div class="cta">
-      <a class="btn btn-gold" href="play/">Play the prototype</a>
+      <a class="btn btn-gold" href="play/index.html">Play the prototype</a>
       <a class="btn btn-ghost" href="#follow">Follow development</a>
     </div>
     <div class="platforms">In development for PC</div>
   </div>
+  <a class="scroll-cue" href="#pitch" aria-label="Scroll down">
+    <span>Scroll</span>
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+  </a>
 </section>
 
 <section id="pitch">
@@ -355,7 +370,7 @@
     <h2>The doom is still creeping.</h2>
     <p>Connivances is in active development. Play the prototype, and follow along as the kingdom, the threat, and the art come together.</p>
     <div class="cta" style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
-      <a class="btn btn-gold" href="play/">Play the prototype</a>
+      <a class="btn btn-gold" href="play/index.html">Play the prototype</a>
       <a class="btn btn-ghost" href="mailto:hello@connivances.com">Get in touch</a>
     </div>
   </div>
@@ -373,7 +388,7 @@
       <div><a href="#world">The World</a></div>
       <div><a href="#factions">Factions</a></div>
       <div><a href="#modes">Modes</a></div>
-      <div><a href="play/">Play the prototype</a></div>
+      <div><a href="play/index.html">Play the prototype</a></div>
     </div>
   </div>
   <div class="wrap">

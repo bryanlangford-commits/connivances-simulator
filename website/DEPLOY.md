@@ -15,6 +15,15 @@ Anything in `ANGLE_BRACKETS` is a value you fill in once and reuse.
 
 ## Part A: One-time setup (first deploy only)
 
+> **ALREADY PROVISIONED and live.** The connivances.com stack exists and is
+> serving. You do NOT need Part A. For updates, use Part C with these values:
+> - Bucket: `s3://connivances.com`
+> - CloudFront distribution ID: `E2AZVCUXHXEUSZ`
+> - CloudFront domain: `d12cvmcygvrttj.cloudfront.net`
+> - ACM cert ARN: `arn:aws:acm:us-east-1:966239516407:certificate/a72bb860-ea93-4806-b261-995a7937e70c`
+>
+> Part A below is kept only as a record of how the stack was built.
+
 You do this block once. After it is done, every future update is just Part C.
 
 ### A0. Prerequisites (one time, on your machine)
@@ -181,7 +190,7 @@ Then refresh the CloudFront cache so visitors see the new version right away
 instead of waiting for the edge cache to expire:
 
 ```powershell
-aws cloudfront create-invalidation --distribution-id <DISTRIBUTION_ID> --paths "/*"
+aws cloudfront create-invalidation --distribution-id E2AZVCUXHXEUSZ --paths "/*"
 ```
 
 That is it. Changes are live within a minute or two.
