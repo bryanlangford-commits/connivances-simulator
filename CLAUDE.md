@@ -42,6 +42,10 @@ as the project grows.
 
 ## Key design docs
 
+- `PROJECT_STATUS.md` (repo root) — **cross-repo orientation:** the two repos,
+  which branch is live (Godot `onboarding`, 37 ahead of `main`), where QA really
+  lives, doc freshness, and the Godot→UE5 thread. Read this for "where is
+  everything." Snapshot, dated; trust the repos when it goes stale.
 - `deliverables/godot_handoff_pack/` — **START HERE.** The current authoritative
   handoff package (source of truth for the Godot port): `README.md` (precedence +
   canonical build), `00_CURRENT_STATE_OVERVIEW.md`, `CHANGES_SINCE_v2_3.md`
