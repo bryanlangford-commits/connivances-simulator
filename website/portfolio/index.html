@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bryan Langford</title>
+<meta name="description" content="Bryan Langford, executive producer and operations leader in games. Twenty years at Blizzard, NCSOFT, and Intrepid.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0d1016;
+    --panel:#141922;
+    --panel-2:#1b2230;
+    --line:#2a3342;
+    --text:#e9edf4;
+    --muted:#9aa6b6;
+    --gold:#c9a86a;
+    --gold-soft:#e4c98a;
+    --maxw:1060px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;overflow-x:hidden;background:var(--ink);color:var(--text);
+    font-family:Inter,system-ui,sans-serif;line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+  a{color:inherit}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+  .eyebrow{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600}
+  .todo{display:inline-block;border:1px dashed var(--gold);color:var(--gold-soft);
+    background:rgba(201,168,106,.08);border-radius:5px;padding:1px 7px;
+    font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;font-weight:600;vertical-align:middle}
+
+  /* header */
+  header{position:sticky;top:0;z-index:20;background:rgba(13,16,22,.82);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+  .brand{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700}
+  nav a{margin-left:24px;text-decoration:none;color:var(--muted);font-size:.9rem;font-weight:500}
+  nav a:hover{color:var(--text)}
+  @media(max-width:620px){nav a{margin-left:15px;font-size:.8rem}}
+
+  /* hero */
+  .hero{padding:90px 0 66px;border-bottom:1px solid var(--line)}
+  .hero h1{font-size:clamp(2.6rem,9vw,5rem);letter-spacing:.01em}
+  .hero .role{font-size:clamp(1.1rem,3.4vw,1.5rem);color:var(--gold-soft);
+    font-family:'Cormorant Garamond',serif;font-weight:600;margin-top:6px}
+  .hero .pitch{max-width:64ch;color:#cdd5e0;font-size:1.1rem;margin-top:22px}
+  .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+  .btn{display:inline-block;text-decoration:none;font-weight:600;font-size:.92rem;
+    padding:12px 22px;border-radius:999px;transition:transform .12s,background .2s,border-color .2s;cursor:pointer}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-solid{background:var(--gold);color:#241c0c}
+  .btn-solid:hover{background:var(--gold-soft)}
+  .btn-ghost{border:1px solid var(--line);color:var(--text)}
+  .btn-ghost:hover{border-color:var(--gold)}
+
+  /* stats */
+  .stats{display:flex;flex-wrap:wrap;gap:14px;margin-top:40px}
+  .stat{flex:1 1 150px;min-width:140px;background:var(--panel);border:1px solid var(--line);
+    border-radius:12px;padding:16px 18px}
+  .stat strong{display:block;font-family:'Cormorant Garamond',serif;font-size:1.9rem;color:var(--gold-soft);line-height:1}
+  .stat span{display:block;margin-top:6px;color:var(--muted);font-size:.8rem;line-height:1.35}
+
+  /* sections */
+  section{padding:64px 0}
+  .sec-head{margin-bottom:32px}
+  .sec-head h2{font-size:clamp(1.8rem,5vw,2.6rem)}
+  .sec-head p{color:var(--muted);max-width:60ch;margin:10px 0 0}
+
+  /* cards */
+  .stack{display:grid;gap:20px}
+  .proj{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px}
+  .proj.feature{border-color:var(--gold);background:linear-gradient(180deg,rgba(201,168,106,.06),var(--panel))}
+  .proj h3{font-size:1.55rem}
+  .proj .meta{display:flex;flex-wrap:wrap;gap:6px 16px;margin:6px 0 14px;color:var(--muted);font-size:.84rem}
+  .proj .meta b{color:var(--text);font-weight:600}
+  .proj ul{margin:0;padding-left:18px;color:#cdd5e0}
+  .proj ul li{margin-bottom:7px}
+  .proj p{margin:0 0 10px;color:#cdd5e0}
+  .tag{display:inline-block;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:6px}
+  .proj a.visit{color:var(--gold-soft);text-decoration:none;font-weight:600;font-size:.9rem}
+  .proj a.visit:hover{text-decoration:underline}
+
+  /* leadership grid */
+  .lead-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  @media(max-width:720px){.lead-grid{grid-template-columns:1fr}}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .card h3{font-size:1.25rem;margin-bottom:8px}
+  .card p{margin:0;color:#cdd5e0}
+
+  /* about */
+  .about{background:var(--panel-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .about .wrap{display:grid;grid-template-columns:200px 1fr;gap:36px;align-items:start}
+  @media(max-width:720px){.about .wrap{grid-template-columns:1fr}}
+  .headshot{width:200px;height:240px;border-radius:12px;border:1px solid var(--line);
+    background:repeating-linear-gradient(45deg,#1b2230,#1b2230 12px,#161c27 12px,#161c27 24px);
+    display:flex;align-items:center;justify-content:center;text-align:center;color:var(--muted);font-size:.8rem;padding:14px}
+  @media(max-width:720px){.headshot{width:160px;height:190px}}
+  .about p{color:#cdd5e0;margin:0 0 14px}
+
+  /* contact */
+  .contact{text-align:center}
+  .contact h2{font-size:clamp(1.9rem,6vw,3rem)}
+  .contact p{color:var(--muted);max-width:54ch;margin:14px auto 26px}
+
+  footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.84rem}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+  footer a{color:var(--muted);text-decoration:none}
+  footer a:hover{color:var(--text)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand">Bryan Langford</div>
+    <nav>
+      <a href="#work">Experience</a>
+      <a href="#strengths">How I Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Executive Producer &middot; Operations &middot; Chief of Staff</div>
+    <h1>Bryan Langford</h1>
+    <div class="role">Twenty years keeping game studios running.</div>
+    <p class="pitch">
+      I help game studios grow up. Across Blizzard, NCSOFT, and Intrepid, I have built
+      the leadership teams, planning rhythms, and financial models that let creative
+      people ship big games without the wheels coming off. Lately I am building one of
+      my own.
+    </p>
+    <div class="cta">
+      <a class="btn btn-solid" href="#contact">Get in touch</a>
+      <a class="btn btn-ghost" href="Bryan_Langford_Resume.pdf" download>Download resume</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/bryan-langford" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><strong>20+</strong><span>years in games</span></div>
+      <div class="stat"><strong>220+</strong><span>person studio scaled</span></div>
+      <div class="stat"><strong>$110M</strong><span>project operations built</span></div>
+      <div class="stat"><strong>3</strong><span>marquee studios: Blizzard, NCSOFT, Intrepid</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Selected Experience</div>
+      <h2>Where I have done the work.</h2>
+      <p>Operations, production, and financial leadership across three of the biggest
+      names in the industry.</p>
+    </div>
+
+    <div class="stack">
+
+      <article class="proj">
+        <h3>Intrepid Studios</h3>
+        <div class="meta">
+          <span><b>Executive Producer &amp; Chief of Staff</b></span>
+          <span>2019 &ndash; 2026</span>
+        </div>
+        <p>Executive partner to the founder and CEO: operational planning, organizational
+        design, and financial analysis for a studio building a $110M game.</p>
+        <ul>
+          <li>Built the financial and workforce planning models behind a studio running a $4M monthly burn, and brought procurement and vendor recommendations to the CEO for final approval.</li>
+          <li>Scaled the company past 220 people over seven years, putting in the leadership structures, operating rhythms, and accountability a fast-growing studio needs.</li>
+          <li>Built and led director-level teams across engineering, production, QA, technology, HR, finance, legal, and recruiting.</li>
+          <li>Led remote-work and business-continuity planning through COVID-19.</li>
+        </ul>
+      </article>
+
+      <article class="proj">
+        <h3>NCSOFT / NC Interactive</h3>
+        <div class="meta">
+          <span><b>Lead Producer &amp; Product Owner</b></span>
+          <span>2015 &ndash; 2019</span>
+        </div>
+        <ul>
+          <li>Led product ownership and cross-functional publishing operations for Blade &amp; Soul, Master X Master, and Lineage Eternal.</li>
+          <li>Owned P&amp;L planning, budgets, and revenue projections for Blade &amp; Soul.</li>
+          <li>Ran launch milestones and live-environment readiness, including a 500-person internal alpha.</li>
+        </ul>
+      </article>
+
+      <article class="proj">
+        <h3>Blizzard Entertainment</h3>
+        <div class="meta">
+          <span><b>Senior Producer &middot; Cinematics Dept. Manager &middot; Global E-Commerce Manager</b></span>
+          <span>2004 &ndash; 2015</span>
+        </div>
+        <ul>
+          <li>Managed a 35-person cinematics team of artists and programmers, directing schedules, priorities, and the tools and bug backlogs.</li>
+          <li>Led global e-commerce logistics, fulfillment, and marketing, and built licensing, royalty-analysis, and product-approval workflows.</li>
+        </ul>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHAT I'M BUILDING NOW ============ -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">What I Am Building Now</div>
+      <h2>A game of my own.</h2>
+    </div>
+    <div class="stack">
+      <article class="proj feature">
+        <span class="tag">Current</span>
+        <h3>Connivances</h3>
+        <div class="meta">
+          <span><b>Creator, Designer, Producer</b></span>
+          <span>PC, in development</span>
+          <span>Godot</span>
+          <span>2026</span>
+        </div>
+        <p>An original deck-builder with TCG-style mechanics and a 3D presentation, where
+        the tools that build your kingdom become the weapons used against you. I own it end
+        to end: systems design, production, a full game client, onboarding, a QA harness,
+        original lore, and an AI-assisted build pipeline. It keeps my hands on the craft and
+        on the new tools.</p>
+        <p><a class="visit" href="https://connivances.com" target="_blank" rel="noopener">Visit connivances.com &rsaquo;</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW I WORK ============ -->
+<section id="strengths">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">How I Work</div>
+      <h2>The part that is not on a credits screen.</h2>
+      <p>What a studio actually hires an operations leader for.</p>
+    </div>
+
+    <div class="lead-grid">
+      <div class="card">
+        <h3>Financial stewardship</h3>
+        <p>Planning around a $4M monthly burn, $2.9M of it payroll. Procurement and vendor
+        evaluations across outsourcing, licensing, cloud, DevOps, and security, with
+        recommendations prepared for CEO approval. At Intrepid I also designed the studio's
+        revenue-sharing bonus program and the calculators behind it.</p>
+      </div>
+      <div class="card">
+        <h3>Scaling organizations</h3>
+        <p>Took a startup past 220 people over seven years: leadership structures,
+        operating rhythms, workforce planning, and the cross-functional accountability
+        that holds a growing studio together.</p>
+      </div>
+      <div class="card">
+        <h3>Building leaders</h3>
+        <p>Built and led director-level teams across nearly every studio function, and
+        supported career pathways and succession planning so the organization keeps its
+        people as it grows.</p>
+      </div>
+      <div class="card">
+        <h3>AI-enabled operations</h3>
+        <p>Scheduled, agent-driven workflows built with AI tools, Bash, PowerShell, and
+        structured specs, always with a validation step before anyone relies on the output.
+        Hands-on with Claude, ChatGPT, Cursor, Copilot, and Godot.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<div class="about">
+  <section id="about" style="padding:64px 0">
+    <div class="wrap">
+      <div class="headshot">Headshot<br>goes here<br><span class="todo" style="margin-top:8px">add photo</span></div>
+      <div>
+        <div class="eyebrow">About</div>
+        <h2 style="font-size:clamp(1.8rem,5vw,2.6rem);margin:6px 0 16px">The short version.</h2>
+        <p>I have spent a bit over twenty years in games, most of it making sure the people
+        building them have what they need to succeed. I started at Blizzard managing
+        cinematics and global e-commerce, led publishing and product work at NCSOFT, and
+        spent seven years as Executive Producer and Chief of Staff at Intrepid, as the
+        founder's operational right hand through the studio's biggest years of growth.</p>
+        <p>I care about building teams that last, keeping the numbers honest, and using new
+        tools, AI included, to do the work better rather than louder. To push my production
+        teams toward a shared language, I had the whole group professionally Scrum-certified.
+        These days I am also designing and building a game of my own.</p>
+        <p style="color:var(--muted);font-size:.9rem;margin:0">B.A., California State University, Fullerton. Based in Southern California, open to remote.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="eyebrow">Contact</div>
+    <h2>Let&rsquo;s talk.</h2>
+    <p>Open to executive operations, head of production, and chief-of-staff roles in games
+    and beyond. The best way to reach me is email or LinkedIn.</p>
+    <div class="cta" style="justify-content:center">
+      <a class="btn btn-solid" id="email" href="#">Email me</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/bryan-langford" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-ghost" href="Bryan_Langford_Resume.pdf" download>Resume (PDF)</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>&copy; <span id="yr"></span> Bryan Langford</div>
+    <div><a href="https://connivances.com" target="_blank" rel="noopener">connivances.com</a></div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  // email assembled in script so it is not sitting in the page source for scrapers
+  (function(){
+    var u = 'bryan.langford', d = 'gmail.com';
+    var a = document.getElementById('email');
+    a.href = 'mailto:' + u + '@' + d;
+  })();
+</script>
+</body>
+</html>
