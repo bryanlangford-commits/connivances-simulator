@@ -88,6 +88,19 @@
   .proj a.visit{color:var(--gold-soft);text-decoration:none;font-weight:600;font-size:.9rem}
   .proj a.visit:hover{text-decoration:underline}
 
+  /* selected work */
+  .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  @media(max-width:760px){.work-grid{grid-template-columns:1fr}}
+  a.work-card{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit;
+    background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;
+    transition:transform .12s ease,border-color .2s}
+  a.work-card:hover{transform:translateY(-3px);border-color:var(--gold)}
+  a.work-card h3{font-size:1.3rem;margin-top:2px}
+  a.work-card p{margin:0;color:var(--muted);font-size:.92rem}
+  a.work-card .more{margin-top:auto;padding-top:8px;color:var(--gold-soft);font-weight:600;font-size:.85rem}
+  .sec-head p a{color:var(--gold-soft);text-decoration:none;font-weight:600}
+  .sec-head p a:hover{text-decoration:underline}
+
   /* leadership grid */
   .lead-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
   @media(max-width:720px){.lead-grid{grid-template-columns:1fr}}
@@ -124,6 +137,7 @@
     <nav>
       <a href="#work">Experience</a>
       <a href="#strengths">How I Work</a>
+      <a href="/portfolio/index.html">Portfolio</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -224,6 +238,37 @@
         </ul>
       </article>
 
+    </div>
+  </div>
+</section>
+
+<!-- ============ SELECTED WORK ============ -->
+<section id="selected-work" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Selected Work</div>
+      <h2>A closer look at the craft.</h2>
+      <p>Anonymized samples of the strategy, financial modeling, and production work behind the roles above. <a href="/portfolio/index.html">See the full portfolio &rsaquo;</a></p>
+    </div>
+    <div class="work-grid">
+      <a class="work-card" href="/portfolio/index.html#case-01">
+        <span class="tag">Strategy &amp; Executive</span>
+        <h3>Turnaround strategy &amp; runway modeling</h3>
+        <p>Choosing a studio's path for the year after a breakout early-access launch, balancing burn, headcount, scope, and the valuation it could capture.</p>
+        <span class="more">Open case study &rsaquo;</span>
+      </a>
+      <a class="work-card" href="/portfolio/index.html#case-03">
+        <span class="tag">Financial Modeling</span>
+        <h3>Studio business model &amp; velocity burndown</h3>
+        <p>Turning real team velocity and remaining scope into a credible answer to "when can we launch, and what will it cost to get there?"</p>
+        <span class="more">Open case study &rsaquo;</span>
+      </a>
+      <a class="work-card" href="/portfolio/index.html#case-11">
+        <span class="tag">Production &amp; Process</span>
+        <h3>Production management boards</h3>
+        <p>A fast, hard-stop leadership triage board and a capacity Gantt that keep a multi-team production honest about what actually ships.</p>
+        <span class="more">Open case study &rsaquo;</span>
+      </a>
     </div>
   </div>
 </section>
