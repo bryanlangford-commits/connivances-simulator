@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connivances &middot; Request a demo</title>
+<meta name="description" content="Connivances is in active development. The playable build is not public yet, but you can request a private demo under a simple NDA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0c0e14; --panel:#161a26; --panel-2:#1c2130;
+    --line:rgba(201,169,106,0.18); --line-strong:rgba(201,169,106,0.42);
+    --text:#ece7da; --muted:#9aa0b0; --gold:#c9a96a; --gold-bright:#e7c988;
+    --maxw:1120px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;overflow-x:hidden;min-height:100vh;
+    display:flex;flex-direction:column;
+    background:
+      radial-gradient(1200px 700px at 80% -10%, rgba(58,74,122,0.35), transparent 60%),
+      radial-gradient(900px 600px at 0% 10%, rgba(47,111,106,0.18), transparent 55%),
+      linear-gradient(180deg, #0b0d12 0%, #0c0e14 40%, #0a0c11 100%);
+    color:var(--text);
+    font-family:"Inter",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    line-height:1.6;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+  h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;margin:0;
+    font-size:clamp(2.2rem,6vw,4rem);letter-spacing:.02em}
+  a{color:inherit}
+  .eyebrow{font-size:.78rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:600}
+
+  header.site{
+    position:sticky;top:0;z-index:20;backdrop-filter:blur(10px);
+    background:linear-gradient(180deg, rgba(10,12,17,0.9), rgba(10,12,17,0.55));
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:62px}
+  .brand{font-family:"Cormorant Garamond",serif;font-size:1.5rem;letter-spacing:.06em;color:var(--gold-bright)}
+  .brand b{font-weight:600}
+  .nav a.home{color:var(--muted);text-decoration:none;font-size:.92rem;transition:color .2s}
+  .nav a.home:hover{color:var(--text)}
+
+  .btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:600;font-size:.96rem;
+    text-decoration:none;cursor:pointer;transition:transform .15s ease, box-shadow .2s ease, background .2s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-gold{background:linear-gradient(180deg,var(--gold-bright),var(--gold));color:#231a0b;box-shadow:0 10px 30px rgba(201,169,106,0.25)}
+  .btn-ghost{border:1px solid var(--line-strong);color:var(--text)}
+  .btn-ghost:hover{border-color:var(--gold);color:var(--gold-bright)}
+
+  main{flex:1;display:flex;align-items:center;padding:72px 0 96px}
+  .card{max-width:620px;margin:0 auto;text-align:center}
+  .card h1{margin-top:16px}
+  .card p{color:#c7ccd8;font-size:1.06rem;margin:20px auto 0;max-width:560px}
+  .card .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+  .card .nda{margin-top:28px;font-size:.86rem;color:var(--muted)}
+
+  footer{border-top:1px solid var(--line);padding:40px 0 48px;color:var(--muted);font-size:.9rem}
+  footer .brand{font-size:1.3rem}
+  footer .disclosure{margin-top:14px;font-size:.8rem;color:#6a7080;max-width:560px}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <div class="brand"><b>Connivances</b></div>
+    <a class="home" href="/">Back to the site</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="card">
+      <div class="eyebrow">A private look</div>
+      <h1>Not public just yet</h1>
+      <p>
+        Connivances is still being built, and the playable version is not open to the
+        public yet. I would rather walk you through it myself first.
+      </p>
+      <p>
+        If you want an early look, send a note and I will set up a private demo. It is a
+        short, hands-on run through where the game stands today: building a kingdom from the
+        five guilds, bending the seasons, and holding the line as the doom creeps up through
+        the Portal.
+      </p>
+      <div class="cta">
+        <a class="btn btn-gold" href="mailto:hello@connivances.com?subject=Connivances%20private%20demo">Request a demo</a>
+        <a class="btn btn-ghost" href="/">Back to the site</a>
+      </div>
+      <div class="nda">Because much of the game is still under wraps, a demo comes with a simple NDA.</div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="brand" style="color:var(--gold-bright)">Connivances</div>
+    <div style="margin-top:6px">A game by Augury Forge Studios. Built in Godot.</div>
+    <div class="disclosure">
+      Connivances is made with care, and with the help of AI tools, which we disclose inside the game.
+      &copy; <span id="yr"></span> Augury Forge Studios.
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body>
+</html>
