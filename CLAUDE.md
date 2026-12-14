@@ -39,6 +39,13 @@ as the project grows.
   worldbuilding continuity. Writes to `docs/design/narrative/` and maintains
   `docs/design/WORLD_AND_LORE_REFERENCE.md`. Bryan owns canon; the agent drafts
   and guards continuity, never retcons on its own authority.
+- **economy-designer** — meta-economy and Shoppes architect: Standing pricing,
+  the shelf (tiers, bands, power ratings, service surcharges, early pool,
+  rotation), deck add/trim costs, War Chest and per-fight payouts, progression
+  pacing. Prices a card by the power of its SERVICE, not its rarity, and outputs
+  the project's real dials (1-5 rating + Standing). Consumes `tcg-designer`'s
+  power ratings; defers in-match card mechanics to it. Writes to
+  `docs/design/economy/`.
 
 ## Key design docs
 
