@@ -1806,7 +1806,7 @@
     },
     {
       "id": "falla",
-      "name": "Fallah",
+      "name": "Falla",
       "guild": "Factionless",
       "type": "Recruit",
       "subtype": null,

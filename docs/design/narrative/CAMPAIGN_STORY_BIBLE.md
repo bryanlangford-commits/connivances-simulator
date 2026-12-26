@@ -1,6 +1,6 @@
 # Your Journey: Campaign Story Bible
 
-_Written 2026-12-25 from Bryan's timeline brief and his source docs (`source_docs/`). Built and playable in the Godot client (uncommitted, `onboarding` working tree). Every word of in-game text is in [JOURNEY_SCRIPT.md](JOURNEY_SCRIPT.md). Bryan owns canon: every name and choice marked **(proposed)** is mine and waits for his ruling._
+_Written 2026-12-25 from Bryan's timeline brief and his source docs (`source_docs/`). Built and playable in the Godot client (`onboarding` branch, commit cd272fd). Every word of in-game text is in [JOURNEY_SCRIPT.md](JOURNEY_SCRIPT.md). Bryan owns canon: every name and choice marked **(proposed)** is mine and waits for his ruling._
 
 ## What this is
 
@@ -45,22 +45,22 @@ The **steward's voice** ("my lord") does the noticing and the not-saying: "There
 | Name | Role | Status |
 |---|---|---|
 | The King | Unnamed, would-be benevolent, secretly behind the portal | Canon |
-| Falla | Augury prodigy; sabotaged, released; "the Unbound" | Canon (display spelling Falla here; see question 1) |
+| Falla | Augury prodigy; sabotaged, released; "the Unbound" | Canon (spelled Falla everywhere) |
 | Laere | Conjurer savant; summoned Austis; unmakes the stones | Canon |
 | Austis | Laere's Minikowa | Canon |
 | Jaord | Falla's father; Better Than Goods | Canon |
-| Kelvan | Laere's father; made a **bridge-wright** who drowns in Year 7 | Canon name, profession (proposed) |
+| Kelvan | Laere's father; made a **bridge-wright** who drowns in Year 7 | Canon name, profession approved for try-out |
 | Rose | Augur who recruits Falla | Canon |
-| Mira | Jaord's wife | (proposed) |
-| Grace Master Oduin | Grace Master of Divination; Falla's champion; knows nothing | Role canon, name (proposed) |
-| Order Master Hesketh Varro | Head of the Augury order; in the conspiracy | Role canon, name (proposed) |
-| Tobin Reed | The patsy friend; saddles the bird; vanishes | Role canon, name (proposed) |
-| Grand Conjurer Mareth Corvane | Leads the stone work; the man in the vision | Bryan asked for a name: (proposed) |
-| Keeper Amsel | Keeper of secrets / the poison room; warns, vanishes | Role canon, name (proposed) |
-| Assessor Brann and the grey riders | Take the Stone under the King's writ | (proposed) |
-| Thessaly Bourne | Naturalist; asks for the hall of science | (proposed) |
-| Mother Sedge | Village rook-reader | (proposed) |
-| **The hand-and-coin seal** | The unnamed order's mark (bankers, storytellers, royalty). Never named in game. Bryan asked to "name the unarmed order": my proposal is **the Quiet Hand** for the design docs only. | (proposed) |
+| Mira | Jaord's wife | Approved for try-out |
+| Grace Master Oduin | Grace Master of Divination; Falla's champion; knows nothing | Role canon, name approved for try-out |
+| Order Master Hesketh Varro | Head of the Augury order; in the conspiracy | Role canon, name approved for try-out |
+| Tobin Reed | The patsy friend; saddles the bird; vanishes | Role canon, name approved for try-out |
+| Grand Conjurer Mareth Corvane | Leads the stone work; the man in the vision | Name approved for try-out |
+| Keeper Amsel | Keeper of secrets / the poison room; warns, vanishes | Role canon, name approved for try-out |
+| Assessor Brann and the grey riders | Take the Stone under the King's writ | Approved for try-out |
+| Thessaly Bourne | Naturalist; asks for the hall of science | Approved for try-out |
+| Mother Sedge | Village rook-reader | Approved for try-out |
+| **The hand-and-coin seal** | The unnamed order's mark (bankers, storytellers, royalty). Never named in game. Bryan asked to "name the unarmed order": my proposal is **the Quiet Hand** for the design docs only. | Approved for try-out |
 
 ## Places used
 
@@ -93,14 +93,13 @@ None of the buildings is built yet. They are **designed, held for Bryan's approv
 6. **The Storytellers' play.** Heroes who glorify staying in your station, with no lords, no conjurers and no ring: Bryan's source docs' thesis, played as a riot the lord must calm with Morale, not steel.
 7. **The ending stays quiet.** Falla sees the ring and says nothing yet. That leaves room for the conspiracy reveal and the Creators/gods expansion.
 
-## Questions for Bryan
+## Rulings from Bryan (2026-12-26)
 
-1. Display spelling: the memory canon note says **Fallah**, but your new timeline writes **Falla**. The arcs use **Falla**. Which is final?
-2. Approve or rename the proposed names (table above), especially **Grand Conjurer Mareth Corvane**, **Order Master Hesketh Varro**, and **the Quiet Hand** for the unnamed order.
-3. Is the Sundering Stone being the fifth stone right for canon?
-4. Should the arc finale of The Seeping Portal stay the Creeping Doom mode (as now), or get a bespoke story boss?
-5. Theipeann was canon as a "village" (memory note). It now grows village, town, city across the arcs, per your timeline. Good?
-6. Arc rewards are flat (6 per chapter, 15 per arc). Do you want arc clears to *unlock* the town buildings once those are approved?
+1. **Spelling: Falla, everywhere.** No final h. Both repos were swept; Bryan's own source docs are left as he wrote them.
+2. **Names approved for try-out:** Grand Conjurer Mareth Corvane, Order Master Hesketh Varro, Grace Master Oduin, Tobin Reed, Keeper Amsel, Assessor Brann, Mira, and the rest of the cast table. "The Quiet Hand" stays the design-doc name for the secret order; in game it is still only the hand-and-coin seal.
+3. **The Sundering Stone is the fifth stone. Canon.** It is one of the stones that were sundered long ago, and the first lord of Theipeann mistook it for a border marker and set the border by it. That is why the minotaurs attacked it: their shamans believe the stone is a demon portal. No one in Theipeann can know what the minotaurs think, so the game only ever hints at it (the Fifth Stone chapter now says "Nobody in Theipeann ever asked what the minotaurs thought it was").
+4. **The Seeping Portal keeps the Creeping Doom as its finale.** Bryan: the Creeping Doom is a three-quarters fake end game. It feels like the end, then the conspiracy comes into play in Piecing It Together.
+5. Still open: Theipeann growing village, town, city (assumed yes), and whether arc clears unlock the town buildings (the buildings are now approved for testing; see TOWN_GROWTH_BUILDINGS.md).
 
 ## Art the story would love
 

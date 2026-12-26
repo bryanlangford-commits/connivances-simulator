@@ -153,7 +153,7 @@ Clear Sight is private card flow, so it adds nothing new to PvP threats.
    never counted by `a2`/`a6`/`a8`/`a9` or the `requiresAugury` gate. Tiny.
 3. **Cost and text:** `cost_inf` 3 -> 4. `effect2` becomes the Clear Sight line. `effect1` holds the Auspice
    change, and the +2 Influence moves to the stat row only (keyword-first: don't restate stats).
-4. **Spelling:** code comments and the MD still say "Fallah". Canon is **Falla**. Clean them up on the
+4. **Spelling:** code comments and the MD still say "Falla". Canon is **Falla**. Clean them up on the
    same pass.
 
 **Existing text changes to land the contrast:** none are needed on the Augury cards. They already say

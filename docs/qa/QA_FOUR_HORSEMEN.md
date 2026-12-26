@@ -36,7 +36,7 @@ Recruit copies **in this mode** (override applied; unlisted keep global qty):
 | Augury (a1-a10) | 21 |
 | Conjurer (c1-c9) | 19 |
 | Farmer (f1-f5) | 19 |
-| Fallah | 2 |
+| Falla | 2 |
 | **Total** | **108** |
 
 Builder is the most common faction (24/108 ~ 22%), matching stated intent.

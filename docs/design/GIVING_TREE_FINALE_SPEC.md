@@ -74,7 +74,7 @@ dormancy / the tree actor already use). **No "turns-held-in-season" counter need
 
 | Auspice | Nurture meaning (stages 1–6) | FINALE effect on the Blight | Reachable via |
 |---|---|---|---|
-| **Famine** | the drought that nearly killed it | **DENY −10 HP**, no attack | `'any'` (Channeler/Witchdoctor/Fallah) |
+| **Famine** | the drought that nearly killed it | **DENY −10 HP**, no attack | `'any'` (Channeler/Witchdoctor/Falla) |
 | **Winter** | rest / hold hand | **DENY −6 HP**, no attack; freezes changers in hand | Augury Initiate (`'mystic-harvest'`) |
 | **Harvest** | fed the roots | **FEED +6 HP, attack −15 Vitality**; the trap | Augury Initiate |
 | **Mystic** | growth magic | **FEED +4 HP, attack −10 Vitality**; draws a card | Augury Initiate |

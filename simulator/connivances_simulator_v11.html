@@ -929,7 +929,7 @@ const RECRUITS=[
   {id:'f4',name:'Reaper',guild:'Farmer',type:'Recruit',subtype:'Farmer',cost_inf:3,cost_food:1,vp:1,inf:2,food:1,atk_creature:0,atk_siege:0,atk_generic:0,def:0,permanent:false,isWall:false,fly:false,isCreatureType:false,canLegend:false,drawOnPlay:0,isPossession:false,isTrophy:false,requiresBuilder:false,requiresWarrior:false,isBuilder:false,isConjurer:false,isWarrior:false,isSiegeman:false,auspiceTag:null,repairCount:0,effect1:'+2 Influence. +1 Food.',effect2:'Harvest: +2 Food instead.',qty:4},
   {id:'f5',name:'Supplier',guild:'Farmer',type:'Recruit',subtype:'Farmer',cost_inf:3,cost_food:1,vp:1,inf:2,food:1,atk_creature:0,atk_siege:0,atk_generic:0,def:0,permanent:false,isWall:false,fly:false,isCreatureType:false,canLegend:false,drawOnPlay:0,isPossession:false,isTrophy:false,requiresBuilder:false,requiresWarrior:false,isBuilder:false,isConjurer:false,isWarrior:false,isSiegeman:false,auspiceTag:null,repairCount:0,effect1:'+2 Influence. +1 Food.',effect2:'MAY convert unused Food to card draws at end of turn.',qty:3},
   // FACTIONLESS
-  {id:'falla',name:'Fallah',guild:'Factionless',type:'Recruit',subtype:null,cost_inf:3,cost_food:1,vp:2,inf:2,food:0,atk_creature:0,atk_siege:0,atk_generic:0,def:0,permanent:false,isWall:false,fly:false,isCreatureType:false,canLegend:false,drawOnPlay:0,isPossession:false,isTrophy:false,requiresBuilder:false,requiresWarrior:false,isBuilder:false,isConjurer:false,isWarrior:false,isSiegeman:false,auspiceTag:null,repairCount:0,effect1:'+2 Influence.',effect2:'MAY change the Auspice freely.',qty:2},
+  {id:'falla',name:'Falla',guild:'Factionless',type:'Recruit',subtype:null,cost_inf:3,cost_food:1,vp:2,inf:2,food:0,atk_creature:0,atk_siege:0,atk_generic:0,def:0,permanent:false,isWall:false,fly:false,isCreatureType:false,canLegend:false,drawOnPlay:0,isPossession:false,isTrophy:false,requiresBuilder:false,requiresWarrior:false,isBuilder:false,isConjurer:false,isWarrior:false,isSiegeman:false,auspiceTag:null,repairCount:0,effect1:'+2 Influence.',effect2:'MAY change the Auspice freely.',qty:2},
 ];
 
 // ── BUILDINGS ────────────────────────────────────────────────────────
@@ -2275,7 +2275,7 @@ function playCard(uid, toLegend){
     if(card.id==='ai'){
       S.auspiceUses.push('mystic-harvest');
     }
-    // Channeler, Witchdoctor, Fallah: one use, any auspice
+    // Channeler, Witchdoctor, Falla: one use, any auspice
     if(card.id==='a3'||card.id==='a7'||card.id==='falla'){
       S.auspiceUses.push('any');
     }
@@ -2830,7 +2830,7 @@ function setAuspice(i){
   if(useIdx===-1){
     const usesLeft=S.auspiceUses.length;
     if(usesLeft===0){
-      addLog('No Auspice changes available — play Channeler, Witchdoctor, Augury Initiate, or Fallah first.','bad');
+      addLog('No Auspice changes available — play Channeler, Witchdoctor, Augury Initiate, or Falla first.','bad');
     } else {
       addLog('No valid use for that Auspice — remaining uses only allow Mystic or Harvest.','bad');
     }

@@ -2451,7 +2451,7 @@ body[data-auspice="winter"]  .resource-bar{background:#132434;}
     },
     {
       "id": "falla",
-      "name": "Fallah",
+      "name": "Falla",
       "guild": "Factionless",
       "type": "Recruit",
       "subtype": null,
@@ -5538,7 +5538,7 @@ function playCard(uid, toLegend){
     if(card.id==='ai'){
       S.auspiceUses.push('mystic-harvest');
     }
-    // Channeler, Witchdoctor, Fallah: one use, any auspice
+    // Channeler, Witchdoctor, Falla: one use, any auspice
     if(card.id==='a3'||card.id==='a7'||card.id==='falla'){
       S.auspiceUses.push('any');
     }
@@ -6093,7 +6093,7 @@ function setAuspice(i){
   if(useIdx===-1){
     const usesLeft=S.auspiceUses.length;
     if(usesLeft===0){
-      addLog('No Auspice changes available — play Channeler, Witchdoctor, Augury Initiate, or Fallah first.','bad');
+      addLog('No Auspice changes available — play Channeler, Witchdoctor, Augury Initiate, or Falla first.','bad');
     } else {
       addLog('No valid use for that Auspice — remaining uses only allow Mystic or Harvest.','bad');
     }

@@ -10,7 +10,7 @@ non-permanent recruit, qty 3.
 
 **Design frame:** modest, low rules-overhead, forecaster/"sees through the veil."
 Must avoid the niches already held by other Augury Mages — plain draw (Mage
-Caller), plain change-Auspice (Channeler/Witchdoctor/Initiate/Fallah), unlock
+Caller), plain change-Auspice (Channeler/Witchdoctor/Initiate/Falla), unlock
 Libraries/Armories (Oracle), Conjuration bypass (Soothsayer), +Food-per-mage
 (Herbalist), Augury-Mage ATK payoffs (Necromancer/Doomsayer). All numbers are
 first-pass; **tcg-designer owns final costing/balance.**

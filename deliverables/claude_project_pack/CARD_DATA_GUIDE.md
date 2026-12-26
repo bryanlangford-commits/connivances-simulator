@@ -12,7 +12,7 @@ snapshot**; regenerated from this JSON on request, never hand-edited.
   "_meta":        { ...version/notes... },
   "auspices":     [ 5 auspices; mystic, hunter, harvest, famine, winter ],
   "starter":      [ 5 starter card defs (each with a qty for the 10-card deck) ],
-  "recruits":     [ all recruits; every guild + Fallah ],
+  "recruits":     [ all recruits; every guild + Falla ],
   "buildings":    [ farms, walls, siege, dojo, libraries, armories, granary, caravans ],
   "conjurations": [ creatures, spells, AND possessions ],
   "monsters":     [ guardian monsters + The Portal ],

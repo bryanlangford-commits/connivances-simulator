@@ -183,7 +183,7 @@ All items below were resolved during v9 simulator development (May 2026). Sectio
 |---|---|---|
 | NEW | Auspice real-time food adjustment | ✅ Switching Auspice mid-turn immediately adjusts `S.food` by the delta of Farm bonus/penalty. If 2 Farms are in play and you switch from Harvest (+1/farm) to Mystic (0/farm), food drops by 2 immediately. Switching back restores it. This applies every time the Auspice changes within a turn. |
 | NEW | Mystic immediate draw on switch | ✅ Switching TO Mystic mid-turn draws 1 card immediately. Switching away from Mystic (to any other Auspice) does not remove cards already drawn. Switching back to Mystic again draws another card. This is in addition to the end-of-turn 6-card draw. |
-| NEW | Auspice change is persistent for the turn | ✅ Cards that grant an Auspice change (Channeler, Witchdoctor, Fallah, Augury Initiate) unlock free switching for the **rest of the turn**; the ability is not consumed on first use. Players may switch back and forth freely. Each switch triggers real-time food and Mystic draw effects as above. |
+| NEW | Auspice change is persistent for the turn | ✅ Cards that grant an Auspice change (Channeler, Witchdoctor, Falla, Augury Initiate) unlock free switching for the **rest of the turn**; the ability is not consumed on first use. Players may switch back and forth freely. Each switch triggers real-time food and Mystic draw effects as above. |
 | NEW | Augury Initiate restriction scope | ✅ Augury Initiate restricts switches to Mystic or Harvest only, for the rest of the turn. Playing a second Auspice-change card (e.g. Channeler) in the same turn lifts the restriction, allowing all four. |
 | NEW | Hunter auspice mid-turn Legend | ✅ Under Hunter Auspice, non-permanent cards in the Played area show a → Legend button. Clicking it sends that card to Legend immediately (removing it from the discard pile). One Legend send available per turn under Hunter Auspice. |
 | NEW | Hunter Warrior card | ✅ Playing the Hunter (Warrior) recruit also grants one → Legend send from the Played area, independent of the Auspice. |
@@ -289,9 +289,9 @@ The Auspice is a global modifier. Only one is active at a time. **Auspice effect
 
 | Auspice | Icon | Effect | Changed By |
 |---|---|---|---|
-| **Mystic** | 🌙 | Cleanup draw = 5 (standard for all players). Start of turn: +1 additional card drawn. Mid-turn switch: draw 1 card immediately. Cards with "The Mystic:" text gain bonus effects when played. | Channeler, Witchdoctor, Augury Initiate (Mystic or Harvest only), Fallah, any Augury Mage ability |
+| **Mystic** | 🌙 | Cleanup draw = 5 (standard for all players). Start of turn: +1 additional card drawn. Mid-turn switch: draw 1 card immediately. Cards with "The Mystic:" text gain bonus effects when played. | Channeler, Witchdoctor, Augury Initiate (Mystic or Harvest only), Falla, any Augury Mage ability |
 | **Hunter** | 🦅 | May move one card played this turn to Legend. Applies for the rest of the turn once active. | Hunter (Warrior card), Silent Stalker (Trophy) |
-| **Harvest** | 🌾 | Farms produce +1 Food per Farm per turn. **Real-time: switching to Harvest mid-turn immediately adds +1 Food per active Farm. Switching away removes it immediately.** Reaper gives +2 Food instead of +1 when played under Harvest. | Augury Initiate (Mystic or Harvest only), Channeler, Witchdoctor, Fallah |
+| **Harvest** | 🌾 | Farms produce +1 Food per Farm per turn. **Real-time: switching to Harvest mid-turn immediately adds +1 Food per active Farm. Switching away removes it immediately.** Reaper gives +2 Food instead of +1 when played under Harvest. | Augury Initiate (Mystic or Harvest only), Channeler, Witchdoctor, Falla |
 | **Famine** | 💀 | Farms produce **no Food** (output set to 0, regardless of base value). **Real-time: switching to Famine mid-turn immediately zeroes all active Farm food contributions. Switching away restores them.** Irrigator blocks Famine penalty for the turn it is played. | Dark Magic (forces Famine, no player choice), Noxious Beast (Trophy, passive) |
 
 **Real-time food adjustment rule (critical):**
@@ -306,7 +306,7 @@ Every time the Auspice changes, `S.food` is adjusted immediately by the delta of
   - `'any'` permits all four Auspices.
   - `'mystic-harvest'` permits only Mystic (0) or Harvest (2).
 - Multiple switches are possible in one turn if multiple uses are banked. Switching Harvest → Mystic → Hunter → Mystic requires three cards granting changes (two must be `'any'`).
-- Card grants: Augury Initiate → `'mystic-harvest'`; Channeler, Witchdoctor, Fallah → `'any'`.
+- Card grants: Augury Initiate → `'mystic-harvest'`; Channeler, Witchdoctor, Falla → `'any'`.
 - Dark Magic → forces Famine immediately on play; does not add a use to the queue.
 - All uses reset at end of turn.
 
@@ -571,7 +571,7 @@ The Legend Zone is Connivances' signature deck-refinement system.
 #### FACTIONLESS
 | Name | Cost | VP | Inf | Effect | Qty |
 |---|---|---|---|---|---|
-| Fallah (Failed Augur) | 3 | 2 | +2 | May change the Auspice freely | 2 |
+| Falla (Failed Augur) | 3 | 2 | +2 | May change the Auspice freely | 2 |
 
 ---
 
@@ -744,7 +744,7 @@ All cards follow this universal schema. Unused fields default to `null` or `fals
 | # | Card / Mechanic | Issue | Status |
 |---|---|---|---|
 | 1 | Rice Field | Food output | ✅ Resolved; +2 Food/turn as permanent. Respects Harvest/Famine Auspice. |
-| 2 | Fallah (Failed Augur) | Influence printed | ✅ Consistent; no action needed |
+| 2 | Falla (Failed Augur) | Influence printed | ✅ Consistent; no action needed |
 | 3 | Warlord | Inclusion & effect | ✅ Resolved; included in v1.7 and v9. Retroactive + forthcoming. Two Warlords double the effect. |
 | 4 | Portcullis | Creature immunity scope | ✅ Resolved. Portcullis immunity applies to Portcullis and its bonded Wall Set. 🟡 Creature ATK cannot target any bonded set member. |
 | 5 | King's Note | Qty | ✅ Consistent |
@@ -849,7 +849,7 @@ All cards follow this universal schema. Unused fields default to `null` or `fals
 - [x] Three ATK token types (🟡🔴⚪) with Portcullis targeting restrictions
 - [x] Free-form turn structure (no phase locks; Repair on card play; ATK spend any time)
 - [x] Auspice system: use queue, per-use restriction, real-time food delta, Mystic immediate draw
-- [x] Per-card conditional effects: Reaper, Herbalist, Conjurer's Aid, Scribe, Augury Initiate, Channeler, Witchdoctor, Fallah, Dark Magic, Irrigator
+- [x] Per-card conditional effects: Reaper, Herbalist, Conjurer's Aid, Scribe, Augury Initiate, Channeler, Witchdoctor, Falla, Dark Magic, Irrigator
 - [x] Hunter auspice + Hunter card → Legend from Played area
 - [x] Oracle gate bypass (Libraries + Armories)
 - [x] Soothsayer gate bypass (Conjurations under Mystic)
@@ -1008,7 +1008,7 @@ When starting a new Claude conversation within this project folder to work on a 
 - Pills are **locked by default**. No free clicking.
 - Auspice-change cards push entries to `S.auspiceUses[]`:
   - Augury Initiate (`ai`): pushes `'mystic-harvest'`; permits only index 0 or 2
-  - Channeler (`a3`), Witchdoctor (`a7`), Fallah (`falla`): push `'any'`; permits all four
+  - Channeler (`a3`), Witchdoctor (`a7`), Falla (`falla`): push `'any'`; permits all four
   - Dark Magic (`j5`): forces Famine immediately on play; no queue entry, no pill click
 - Each switch **consumes one queue entry** (the first valid entry for the target auspice)
 - Cannot switch to the **currently active** Auspice
@@ -1027,7 +1027,7 @@ These fire at **card play time** based on current state. All must be explicitly 
 | Augury Initiate | `ai` | Pushes `'mystic-harvest'` to auspice queue |
 | Channeler | `a3` | Pushes `'any'` to auspice queue |
 | Witchdoctor | `a7` | Pushes `'any'` to auspice queue |
-| Fallah | `falla` | Pushes `'any'` to auspice queue |
+| Falla | `falla` | Pushes `'any'` to auspice queue |
 | Soothsayer | `a4` | Sets `soothsayerPlayedThisTurn = true`. Under Mystic Auspice, bypasses the Conjurer gate for Conjuration purchases |
 | Swordsman | `w2` | Sets `swordsmanPlayedThisTurn = true`. In `buyCard`: after any Recruit purchase, if the card qualifies (Warrior subtype, OR Farmer subtype/`isFarmer` when Trainer is active), triggers a confirm prompt. OK = `S.discard.pop()` + `S.deck.unshift()` (card moves to top of deck). Cancel = stays in discard. Applies to any number of purchases per turn. |
 | Trainer | `w3` | Sets `trainerPlayedThisTurn = true`. **Retroactive:** any Farmer already in `S.played` this turn now counts as a Warrior; sets `warriorPlayedThisTurn = true`, increments `warriorsPlayedThisTurn`, and triggers Negotiator bonus if Negotiator was played. **Forthcoming:** any Farmer played while flag is true `countsAsWarrior` in the turn flags block. Farmers identified by `card.subtype === 'Farmer' || card.isFarmer`. |

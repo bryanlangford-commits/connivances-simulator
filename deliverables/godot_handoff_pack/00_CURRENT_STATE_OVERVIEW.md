@@ -9,7 +9,7 @@
 
 A deck-building / TCG-hybrid. You lead one of the kingdom's **orders** (factions), spend **Food** to play cards and **Influence** to buy them, and earn **Victory Points** by owning and serving. The shared threat is **the Seeping Portal**, a tear in the veil loosing monsters.
 
-**Central lore twist (canon):** the King and a secret society *secretly opened the Portal themselves* as a false-flag common enemy to unite a fractured people; magic had only just been rediscovered, so it got out of hand. **Possessions** (wild-magic backlash) exist because conjuring is young and imperfectly leashed. Tone: Japanese-key high fantasy, grounded, betrayal as the throughline. Full canon in the project's `WORLD_AND_LORE_REFERENCE.md`; faction spirit in `FACTION_IDENTITIES.md` (included). Canonical spellings: **Fallah** (with H), **Laere** (A before E); Theipeann is a **village**, the kingdom is unnamed.
+**Central lore twist (canon):** the King and a secret society *secretly opened the Portal themselves* as a false-flag common enemy to unite a fractured people; magic had only just been rediscovered, so it got out of hand. **Possessions** (wild-magic backlash) exist because conjuring is young and imperfectly leashed. Tone: Japanese-key high fantasy, grounded, betrayal as the throughline. Full canon in the project's `WORLD_AND_LORE_REFERENCE.md`; faction spirit in `FACTION_IDENTITIES.md` (included). Canonical spellings: **Falla** (with H), **Laere** (A before E); Theipeann is a **village**, the kingdom is unnamed.
 
 **Strategy context:** finished in the browser simulator → crowdfund → port to **Godot 4** (3D presentation). The simulator is the authoritative prototype of all rules and content.
 
@@ -48,14 +48,14 @@ Arrays: `starter`, `recruits`, `buildings`, `conjurations`, `monsters`, `horseme
 | Category | Unique | Notes |
 |---|---|---|
 | starter | 5 | kn×2, da×5, rf×1, fh×1, ai×1 = **10-card deck** |
-| recruits | 46 | five guilds + Augury Initiate + Fallah |
+| recruits | 46 | five guilds + Augury Initiate + Falla |
 | buildings | 19 | `bg1`–`bg19`; 58 total copies |
 | conjurations | 17 | 7 creatures (j1,j2,j3,j6,j7,j9,j10), 3 spells (j4,j5,j8), 7 possessions (p1–p7) |
 | monsters | 10 | mn_fiend, mn_nightmare, mn_ghoul, mn_minotaur, mn_stalker, mn_gargantuan, mn_dank, mn_dragon, mn_noxious, mn_portal |
 | horsemen | 4 | Conquest(any,8), War(🟡,10), Famine(🔴,9), Death(any+fly,15) |
 | auspices | 6 | mystic, hunter, harvest, famine, winter, usurp |
 
-**Global recruit copies by guild:** Warrior 30, Augury Mage 27, Conjurer 24, Builder 22, Farmer 19, Fallah 2. (Four Horsemen mode uses a copy override; see `GAME_MODES.md`.)
+**Global recruit copies by guild:** Warrior 30, Augury Mage 27, Conjurer 24, Builder 22, Farmer 19, Falla 2. (Four Horsemen mode uses a copy override; see `GAME_MODES.md`.)
 
 ---
 

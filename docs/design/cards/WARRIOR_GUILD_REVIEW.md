@@ -69,7 +69,7 @@ bonuses, and Dojo's margin shrinks to ~nothing. **Rule this before repricing Doj
 
 ### 0.3 "Warriors' differentiator is VP"; **overstated**
 
-Every Recruit in the game is 1 VP except Conjure Master (2) and Fallah (2).
+Every Recruit in the game is 1 VP except Conjure Master (2) and Falla (2).
 Warrior's 22 VP is a function of copy count, not of guild identity. Builder is 22,
 Conjurer ~25. Warriors are not a VP guild in PvP either. So "PvE strips their
 differentiator by making VP inert" is not the real mechanism.
@@ -860,7 +860,7 @@ If the answer is *"no permanents; that is what makes them different"*, then:
   mages-played-this-turn is their equivalent of the Warrior's body count. 3 mages
   → 3 ATK. Same design grammar as the Warrior fix, different currency.
 - **It is properly taxed.** Reaching Hunter costs an Auspice use, and only
-  Channeler / Witchdoctor / Fallah grant `'any'`; **Augury Initiate cannot reach
+  Channeler / Witchdoctor / Falla grant `'any'`; **Augury Initiate cannot reach
   Hunter at all** (`'mystic-harvest'` only, §3). So the ATK turn is a turn you are
   *not* spending on Mystic draw or Harvest food. That is a real, legible,
   self-imposed cost, and it is the exact tension the guild is built around.
@@ -958,7 +958,7 @@ Printed text: *"Each Augury Mage gains +1 ATK per Auspice change this turn."*
 - **Magnitude is unbounded on two axes at once** (mages × Auspice changes), which
   is the exact double-scaling failure I removed from my Dojo proposal. 4 mages × 2
   changes = **8 ATK**; above the Portal threshold, from one card. Its only limiter
-  is Auspice-use supply, and Witchdoctor/Channeler/Fallah supply it.
+  is Auspice-use supply, and Witchdoctor/Channeler/Falla supply it.
   ⚠️ **Before adding any Augury ATK card (ask #4), measure Necromancer.** The
   designer's *"you can quick burst a lot of damage"* suggests this is intended, but
   the same designer's anti-spike constraint on Warriors should probably apply here
@@ -1495,7 +1495,7 @@ Necromancer:
 - **Type ⚪** (hits Portcullis; clean closer).
 - **Gated by the Hunter Auspice**; the "The Hunter:" prefix means it only fires while
   Hunter is active, and reaching Hunter costs an `'any'` Auspice use (Channeler /
-  Witchdoctor / Fallah; **Augury Initiate cannot reach Hunter**; `mystic-harvest`
+  Witchdoctor / Falla; **Augury Initiate cannot reach Hunter**; `mystic-harvest`
   only, §3). So the ATK turn is a turn *not* spent on Mystic draw or Harvest food.
 - **This gate is the anti-spike guarantee and the anti-stack-with-Necromancer
   guarantee:** AM-1 scales on **mage count under Hunter**; Necromancer (option b)

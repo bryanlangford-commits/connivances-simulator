@@ -10,7 +10,7 @@ it at startup (locally via fetch; the standalone/project build inlines it as
 {
   "auspices":     [ ... 4 auspice objects ... ],
   "starter":      [ ... 5 starter cards ... ],
-  "recruits":     [ ... recruits (all guilds + Fallah) ... ],
+  "recruits":     [ ... recruits (all guilds + Falla) ... ],
   "buildings":    [ ... buildings ... ],
   "conjurations": [ ... creatures, spells, AND possessions ... ],
   "monsters":     [ ... monsters + The Portal ... ]

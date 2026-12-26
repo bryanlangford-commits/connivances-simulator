@@ -1,6 +1,14 @@
 # Town Growth: Theipeann's New Buildings (design spec)
 
-> Status: **DRAFT for Bryan's review, 2026-12-25.** Design-lead. Nothing here is built.
+> Status: **BUILT FOR TESTING, 2026-12-26** (Godot `onboarding` branch). Bryan approved the four MAJOR buildings "through testing" on 2026-12-26.
+> Built: Counting House (bonds, 2nd ledger page, the Renewal Works trap), Hunter's Lodge (hooks, one boon per kind, campaign quests only),
+> Scriptorium (one personal Spell Book: Empowered Spell Book base + up to 2 inscriptions, Influence cap 9), Science Center (study a beaten boss
+> for 12 Standing, Bestiary entry + Lodge trophy + Forge components after the next won chapter), and the Carnival with the Augur's Cups
+> (Omen Lock removed). Data: `data/town_buildings.json`. Test: `tests/test_town_v141.gd`. Numbers are first-pass.
+> **Deviation:** conjurations cannot be owned today (the Aviary only sends recruits), so the scribes also sell any inscription for 10 Standing.
+> Not built: Town Center, Harbor, puppet booth, Higher or Lower, the Chronicle.
+>
+> Original draft header (2026-12-25): Design-lead. Nothing here was built at the time.
 > Every item is tagged **MINOR** (UI/data, buildable now) or **MAJOR** (held for Bryan's approval:
 > changes in-match power, adds a Standing faucet/sink, or adds a persistent progression system).
 > Card-layer numbers are examples for `tcg-designer`; Standing numbers are first-pass for

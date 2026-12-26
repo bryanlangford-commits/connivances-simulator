@@ -569,6 +569,8 @@ It is midsummer in the eastern hills, my lord, and you are standing in a ring of
 
 Four of them were recovered by lords across the realm. The fifth came last, by cart, under oiled canvas, and when the canvas came off you knew it at once. It is the Sundering Stone. The border stone you held against the minotaurs in your first season here. The one the grey riders took downriver under the King's writ, fourteen years ago, for study.
 
+You took it for a border marker once, my lord. Everyone did. It stood at the edge of your lands like the old boundary stones of the south, so you set your border by it, and when the minotaurs came for it you thought they wanted your land. Nobody in Theipeann ever asked what the minotaurs thought it was.
+
 Grand Conjurer Corvane says that is the beauty of it: the stone has come home to the hills it came from. The conjurers have set the five in their ring, and tonight at moonrise they will wake them. You have been asked to guard the ceremony.
 
 The stones started humming an hour ago. Things are coming out of the hills toward the sound.

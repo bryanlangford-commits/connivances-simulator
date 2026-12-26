@@ -107,7 +107,7 @@ correct). Balance: Seer qty 3 → reveals 3 of 6, leaving 3 to find by feel; rev
 
 **Other cards to feature as lock-pick tools:** Augury Initiate (`ai`, the cheap
 `mystic-harvest` enabler; backbone, reaches the 4 benign tumblers; seed generously);
-Channeler/Witchdoctor/Fallah (the 'any' augurs; the ONLY way to reach Hunter & Famine
+Channeler/Witchdoctor/Falla (the 'any' augurs; the ONLY way to reach Hunter & Famine
 tumblers, so any tier including those must guarantee at least one 'any' augur reachable);
 Reaper (`f4`, Harvest gives +2 food; accelerates the Harvest charge).
 

@@ -13,7 +13,7 @@ A bank of **future mode / expansion concepts** — earmarked so they aren't lost
 
 **Connivances-specific angles to explore:**
 - **Heroes = lore figures, powers = native systems.** Draw from the "First Betrayals" cast so each Hero bends a Connivances-native lever, not a generic "+1 draw":
-  - **Fallah** (the Augur) — reads/changes the **Auspice**; e.g. once/turn shift the omen, or peek the next monster seal.
+  - **Falla** (the Augur) — reads/changes the **Auspice**; e.g. once/turn shift the omen, or peek the next monster seal.
   - **Laere** (the Conjurer who summoned Austis) — a **summoning / possession-control** power (tame one wild-magic backlash per turn, or a signature summon).
   - **The King** — a **Portal / Legend** power (he opened the Portal; e.g. manipulate the end-trigger clock, or bank Legend at a discount — fits the "King's favor = VP" fantasy).
   - A **Builder lord** (Set bonuses / Remodel) and a **Warlord** (Muster scaling) round out the guilds.

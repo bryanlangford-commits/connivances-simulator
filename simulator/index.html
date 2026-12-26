@@ -2654,7 +2654,7 @@ body[data-auspice="winter"]  .resource-bar{background:#132434;}
     },
     {
       "id": "falla",
-      "name": "Fallah",
+      "name": "Falla",
       "guild": "Factionless",
       "type": "Recruit",
       "subtype": null,
@@ -7189,7 +7189,7 @@ function playCard(uid, toLegend){
     if(card.id==='ai'){
       S.auspiceUses.push('mystic-harvest');
     }
-    // Channeler, Witchdoctor, Fallah: one use, any auspice
+    // Channeler, Witchdoctor, Falla: one use, any auspice
     if(card.id==='a3'||card.id==='a7'||card.id==='falla'){
       S.auspiceUses.push('any');
     }
@@ -7821,14 +7821,14 @@ function setAuspice(i){
   // 'any' permits anything; 'mystic-harvest' permits ONLY the two benign growth
   // auspices. Mystic (0) and Harvest (2); per the Augury Initiate card text
   // ("MAY change Auspice to Mystic or Harvest"). Winter, Usurp, Hunter & Famine all
-  // require a full 'any' augur (Channeler / Witchdoctor / Fallah).
+  // require a full 'any' augur (Channeler / Witchdoctor / Falla).
   const useIdx=S.auspiceUses.findIndex(u=>
     u==='any'||(u==='mystic-harvest'&&(i===0||i===2))
   );
   if(useIdx===-1){
     const usesLeft=S.auspiceUses.length;
     if(usesLeft===0){
-      addLog('No Auspice changes available; play Channeler, Witchdoctor, Augury Initiate, or Fallah first.','bad');
+      addLog('No Auspice changes available; play Channeler, Witchdoctor, Augury Initiate, or Falla first.','bad');
     } else {
       addLog('No valid use for that Auspice; remaining uses only allow Mystic, Harvest, Winter, or Usurp.','bad');
     }

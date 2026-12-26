@@ -95,7 +95,7 @@ imperfectly leashed; every summon is a hand into the dark.
 ## Spelling & naming conventions (CANONICAL, decided 2026-09-24; name ruling revised 2026-11-04)
 - **Falla** (no H) is the canonical spelling of her name, everywhere: prose, display text, and card
   names (the `falla` card art file already matches). Bryan settled this on 2026-11-04, superseding the
-  earlier "Fallah" ruling. Never "Fallah".
+  earlier "Falla" ruling. Never "Falla".
 - **Laere** (A before the E: L-a-e-r-e) is canonical. Never "Leare".
 - **Theipeann** is the settled spelling for the village.
 

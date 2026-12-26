@@ -9,7 +9,7 @@
   "_meta":        { ...version/notes... },
   "auspices":     [ 6 auspices: mystic, hunter, harvest, famine, winter, usurp ],
   "starter":      [ 5 starter defs, each with a qty for the 10-card deck ],
-  "recruits":     [ 46 recruits: Warrior, Augury Mage, Builder, Conjurer, Farmer, + Fallah ],
+  "recruits":     [ 46 recruits: Warrior, Augury Mage, Builder, Conjurer, Farmer, + Falla ],
   "buildings":    [ 19: farms, walls, siege, dojo, libraries, armories, granary, caravans, encampments ],
   "conjurations": [ 17: creatures, spells, AND possessions ],
   "monsters":     [ 10: guardian monsters + The Portal ],
@@ -19,7 +19,7 @@
 
 The **Winter** auspice and the **horsemen** carry `"modes":["long_winter"]`; they appear only in that mode. Everything else is shared across all modes.
 
-**Counts (verified 2026-10-02):** starter 5 (10-card deck), recruits 46, buildings 19 (58 copies), conjurations 17 (7 creatures j1/j2/j3/j6/j7/j9/j10, 3 spells j4/j5/j8, 7 possessions p1–p7), monsters 10, horsemen 4, auspices 6. Global recruit copies: Warrior 30, Augury 27, Conjurer 24, Builder 22, Farmer 19, Fallah 2.
+**Counts (verified 2026-10-02):** starter 5 (10-card deck), recruits 46, buildings 19 (58 copies), conjurations 17 (7 creatures j1/j2/j3/j6/j7/j9/j10, 3 spells j4/j5/j8, 7 possessions p1–p7), monsters 10, horsemen 4, auspices 6. Global recruit copies: Warrior 30, Augury 27, Conjurer 24, Builder 22, Farmer 19, Falla 2.
 
 ## To ADD a card
 

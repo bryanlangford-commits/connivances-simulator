@@ -117,7 +117,7 @@ _Open bugs, with repro steps, expected vs. actual, and severity._
   effectively contributes 1.
 - **Defect 2; free food via the 0-clamp (any Farm).** Line 2509 clamps
   `S.food = Math.max(0, S.food + delta)`. Repro: get any Farm in play, gain
-  Auspice changes (Channeler/Fallah/Witchdoctor/Ghoul trophy), spend food
+  Auspice changes (Channeler/Falla/Witchdoctor/Ghoul trophy), spend food
   down to 0, then Harvest→Famine (negative delta is swallowed by the clamp,
   food stays 0) → Famine→Harvest (positive delta re-added) leaves
   `2 × (farm count)` food generated from nothing. Bounded per turn by
