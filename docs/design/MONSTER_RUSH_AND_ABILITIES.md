@@ -1,5 +1,7 @@
 # Monsters on a shared board: the rush, the call, and their powers
 
+> **2026-12-29 rulings (built in Godot):** the Portal cannot be attacked while ANY monster still guards it (multiplayer used to open at 2 guards left); the host picks the monster count (players + 1 by default, or 4, 5, 6) instead of a fixed 6; ties for most VP go in turn order; each monster shows its motive; the Fifth Protector arrives sealed ("wakes 3 turns after it takes up the guard") and acts like the rest. See `docs/SOURCE_OF_TRUTH.md`.
+
 Built 2026-12-20 for shared Creeping Doom (2 to 5 players, and the AI rival match). Single-player is unchanged.
 Bryan's rulings, worked through separately by design-lead and tcg-designer; both agreed, with changes.
 Replaces sections A, D, E and G of `SHARED_THREAT_TARGETING.md`.

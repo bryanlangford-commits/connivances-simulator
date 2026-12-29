@@ -49,7 +49,7 @@ as the project grows.
 
 ## Key design docs
 
-- `docs/SOURCE_OF_TRUTH.md` — **which doc wins for each topic, which are
+- `docs/SOURCE_OF_TRUTH.md`: **which doc wins for each topic, which are
   history, and the dated rulings ledger.** Check it first when docs disagree;
   log new rulings there the day they are made.
 - `PROJECT_STATUS.md` (repo root) — **cross-repo orientation:** the two repos,

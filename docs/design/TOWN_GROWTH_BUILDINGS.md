@@ -1,5 +1,7 @@
 # Town Growth: Theipeann's New Buildings (design spec)
 
+> **2026-12-29:** The Augur's Cups now pays Standing: your score, from Barker Pell's purse of 4 Standing, which refills each won chapter (Bryan: rewards "capped, like fishing"). The booth backdrop is owed art (`town_cups_booth.png`). The Omen Lock stays parked, tagged "needs improvement".
+
 > Status: **BUILT FOR TESTING, 2026-12-26** (Godot `onboarding` branch). Bryan approved the four MAJOR buildings "through testing" on 2026-12-26.
 > Built: Counting House (bonds, 2nd ledger page, the Renewal Works trap), Hunter's Lodge (hooks, one boon per kind, campaign quests only),
 > Scriptorium (one personal Spell Book: Empowered Spell Book base + up to 2 inscriptions, Influence cap 9), Science Center (study a beaten boss

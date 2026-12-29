@@ -1,5 +1,7 @@
 # Mercenary Market: Attack Mix Review
 
+> **2026-12-29:** Bryan ruled: silent, single-player only, random type, not in PvP, "give me your best recommendation". Option B is BUILT in Godot (`_building_attack_floor`): the Building row always shows one Siege or Morale building while any remain in its supply. Option A (measure) is still worth running. See `docs/SOURCE_OF_TRUTH.md`.
+
 Owner: design-lead. Status: RECOMMENDATION ONLY (Bryan asked for a gut check, 2026-12-27). Step 1 done 2026-12-27: Warlord and Oracle now do what their text says (Godot a48cb5c). Measuring and the Building-row floor await his rulings.
 Oracle checked: `Connivances_Godot/connivances` (`data/cards.json`, `scripts/game_state.gd`,
 `scripts/antagonists/*.gd`). Line numbers below are from those files as of today.

@@ -1,5 +1,7 @@
 # Market Possessions by Row (card layer)
 
+> **2026-12-29:** Bryan revised WHERE possessions live: "ALL possessions live in the conjuration deck. They may only be exposed by buying conjurations." Each row's possessions are now shuffled into the Conjuration deck; a conjuration purchase looses any drawn on the refill, and each seizes a slot in its home row below (caps unchanged). Built in Godot.
+
 Owner: tcg-designer. Date: 2026-12-17. Implements Bryan's ruling of 2026-12-17 (possessions by market row).
 Data: `Connivances_Godot/connivances/data/cards.json`, `conjurations` list, ids p1 to p10.
 Numbers are first-pass and pending playtest.
