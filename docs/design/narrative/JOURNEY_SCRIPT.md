@@ -92,7 +92,7 @@ The ferry takes the cart at midnight. Assessor Brann thanks you in the King's na
 
 The youngest of the grey riders stood at the rail the whole way out, my lord. He was not watching us. He was watching the river behind the ferry, where the water was still moving after the wake had gone.
 
-A letter came from the King's court a week later. His thanks again, warmer still, and a purse of silver for the village. The birds fly east again now. Whatever the Stone was weeping for, it is not ours to carry anymore.
+A letter came from the King's court a week later. His thanks again, warmer still, and a purse of Standing for the village. The birds fly east again now. Whatever the Stone was weeping for, it is not ours to carry anymore.
 
 That is what I keep telling myself.
 

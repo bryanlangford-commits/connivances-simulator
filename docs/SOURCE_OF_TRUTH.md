@@ -100,3 +100,16 @@ Newest first. Each line: the ruling, then where it lives in the build.
 - **Seer:** also reveals the Owlbear's hidden weakness. Built.
 - **Possession art** p8 to p10: logged on the owed-art sheet.
 - **Augur's Cups:** pays Standing from a capped purse (4 per won chapter). Built. Art owed (booth backdrop).
+
+### 2026-12-30
+- **Swordsman (w2):** Warriors bought AFTER a Swordsman is played may go on top of the deck (a choice, the card says
+  "may"). Playing it too late is the player's mistake; the game does not reach back. Built.
+- **Trainer (w3) order matters the same way:** Farmers count as Warriors only once a Trainer is played. Trainer, then
+  Swordsman, then buy Farmers and put them on top, then a Pikeman reveals and draws one: the full combo. The Pikeman
+  now draws a Farmer under a Trainer (it used to leave it on top). Built.
+- **Fishing is a Standing ladder, not a loss:** a landed fish beats the bait that caught it; Worm earns about +1 a
+  take on starter gear; each gear step makes the next bait pay; the top earns enough to fund falcon letters. Glints
+  always give something (the Boot pays 1). Prices in `data/fishing.json`. Built, first pass for playtest.
+- **The King's letter (Dark Portents ch. 2):** "a purse of Standing", not silver. Built.
+- **Counting House ventures can fail** (built): the pitch names its own threat; a subtle omen during
+  the term lets an alert lord withdraw; the Crown's own ventures never fail (the conspiracy tell).

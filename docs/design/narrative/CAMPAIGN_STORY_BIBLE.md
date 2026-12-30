@@ -72,7 +72,7 @@ The design lead's full plan is [../TOWN_GROWTH_BUILDINGS.md](../TOWN_GROWTH_BUIL
 
 | Building | Born in the story | Story beat |
 |---|---|---|
-| Counting House (early bank) | Arc 1 | The counting room where the steward keeps the pebble jar; the King's purse of silver. |
+| Counting House (early bank) | Arc 1 | The counting room where the steward keeps the pebble jar; the King's purse of Standing. |
 | Town Center / Town Hall | Arc 2 ch 1 | Stone for the Square. |
 | Order Halls (Builders' Hall: Hunter's Lodge / Trophy Wall) | Arc 2 ch 2 | Halls of the Orders. |
 | Better Than Goods (shop face) | Arc 2 ch 3 | Jaord's shop. |
