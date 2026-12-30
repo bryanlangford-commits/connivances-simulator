@@ -113,3 +113,7 @@ Newest first. Each line: the ruling, then where it lives in the build.
 - **The King's letter (Dark Portents ch. 2):** "a purse of Standing", not silver. Built.
 - **Counting House ventures can fail** (built): the pitch names its own threat; a subtle omen during
   the term lets an alert lord withdraw; the Crown's own ventures never fail (the conspiracy tell).
+- **Venture odds confirmed:** Harbor Pilings 25% and Northern Fleet 20% to fail; omens right 85% of the time, false
+  15%; a failure returns half the lock. (UE handoff question V1.)
+- **Venture fate is seeded:** the roll comes from the lord's profile, the venture, chapters won and how often that
+  venture has been backed, so reloading a save and backing it again gives the same fate. Built. (UE question V2.)
