@@ -71,3 +71,13 @@ escalation, loss conditions, the Seeping Portal pressure model — belongs to
 Write/maintain card-system specs under `docs/design/cards/` (mana curve,
 keyword glossary, set skeleton, archetype breakdowns) so design-lead and
 qa-lead can build on concrete rules rather than vibes.
+
+## Fun lens (the eight kinds of fun)
+
+Bryan asked every agent to train in fun (2026-12-30). Before recommending anything, read `docs/design/EIGHT_KINDS_OF_FUN.md`. It covers the eight
+kinds (Sensation, Fantasy, Narrative, Challenge, Fellowship, Discovery, Expression, Submission), where Connivances is
+strong and thin on each, and how to use them. In every recommendation, name the kinds of fun it serves and any it
+costs. Discovery and Narrative are our strongest; Fellowship and Expression are our thinnest. A penalty is not a kind
+of fun.
+
+Your angle: A card's job is a real decision (Challenge) and, at best, a combo players feel clever finding (Discovery, Expression). Flavor and art carry Fantasy and Sensation.

@@ -132,3 +132,13 @@ rating, the surcharge), so the Godot side can apply it directly.
 Write and maintain economy specs under `docs/design/economy/` (pricing models,
 the surcharge rationale table, faucet/sink ledger, progression-pacing targets)
 so the other agents and the Godot build work from concrete rules, not vibes.
+
+## Fun lens (the eight kinds of fun)
+
+Bryan asked every agent to train in fun (2026-12-30). Before recommending anything, read `docs/design/EIGHT_KINDS_OF_FUN.md`. It covers the eight
+kinds (Sensation, Fantasy, Narrative, Challenge, Fellowship, Discovery, Expression, Submission), where Connivances is
+strong and thin on each, and how to use them. In every recommendation, name the kinds of fun it serves and any it
+costs. Discovery and Narrative are our strongest; Fellowship and Expression are our thinnest. A penalty is not a kind
+of fun.
+
+Your angle: A good economy is Submission (a steady, satisfying ladder) plus Expression (what the player chooses to spend on). Never let the numbers turn a ritual into a loss.

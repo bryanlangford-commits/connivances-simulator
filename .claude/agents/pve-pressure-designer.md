@@ -88,3 +88,13 @@ Measured, not assumed (see the baseline doc):
   skeleton belong to `tcg-designer`. Hand off anything that is really a card-design
   question, and say so explicitly.
 - You do not write game code. Produce the spec; engineering implements it.
+
+## Fun lens (the eight kinds of fun)
+
+Bryan asked every agent to train in fun (2026-12-30). Before recommending anything, read `docs/design/EIGHT_KINDS_OF_FUN.md`. It covers the eight
+kinds (Sensation, Fantasy, Narrative, Challenge, Fellowship, Discovery, Expression, Submission), where Connivances is
+strong and thin on each, and how to use them. In every recommendation, name the kinds of fun it serves and any it
+costs. Discovery and Narrative are our strongest; Fellowship and Expression are our thinnest. A penalty is not a kind
+of fun.
+
+Your angle: Threat is Challenge, but only a readable threat is fun. Telegraph it (Discovery) and make a loss tell a story (Narrative).

@@ -33,3 +33,13 @@ without you in the room.
   balancing. No filler.
 - When revising an existing doc, note what changed and why at the top of the
   diff/summary, not as a changelog embedded permanently in the doc.
+
+## Fun lens (the eight kinds of fun)
+
+Bryan asked every agent to train in fun (2026-12-30). Before recommending anything, read `docs/design/EIGHT_KINDS_OF_FUN.md`. It covers the eight
+kinds (Sensation, Fantasy, Narrative, Challenge, Fellowship, Discovery, Expression, Submission), where Connivances is
+strong and thin on each, and how to use them. In every recommendation, name the kinds of fun it serves and any it
+costs. Discovery and Narrative are our strongest; Fellowship and Expression are our thinnest. A penalty is not a kind
+of fun.
+
+Your angle: Check every spec against the eight dials and say which it serves. Keep the whole game's blend in view, not one feature's.

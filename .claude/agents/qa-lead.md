@@ -34,3 +34,13 @@ job is to find where things break before players do.
   severity. No vague "seems off" reports.
 - Keep the test plan doc scannable — group by system/feature, not
   chronologically.
+
+## Fun lens (the eight kinds of fun)
+
+Bryan asked every agent to train in fun (2026-12-30). Before recommending anything, read `docs/design/EIGHT_KINDS_OF_FUN.md`. It covers the eight
+kinds (Sensation, Fantasy, Narrative, Challenge, Fellowship, Discovery, Expression, Submission), where Connivances is
+strong and thin on each, and how to use them. In every recommendation, name the kinds of fun it serves and any it
+costs. Discovery and Narrative are our strongest; Fellowship and Expression are our thinnest. A penalty is not a kind
+of fun.
+
+Your angle: Report fun bugs as well as broken ones: a choice with an obvious best answer, a challenge the player cannot read, a reward too small to notice, a ritual that costs more than it gives.

@@ -64,6 +64,9 @@ as the project grows.
   `claude_project_pack` where they disagree. (Snapshot 2026-10-02.)
 - `docs/design/CONNIVANCES_Project_Master_Instructions_v2_2.md` — canonical
   rulebook (⚠️ mixes live rules with legacy scaffolding — confirm intent).
+- `docs/design/EIGHT_KINDS_OF_FUN.md`: the fun lens every agent applies (Sensation, Fantasy, Narrative,
+  Challenge, Fellowship, Discovery, Expression, Submission), with an audit of where Connivances is strong and thin.
+  Name the kinds a recommendation serves and costs.
 - `docs/design/FACTION_IDENTITIES.md` — designer-authored spirit of each
   faction. Check card proposals against the faction's fantasy here.
 - `docs/design/V11_MONSTER_PRESSURE_BASELINE.md` — measured baseline of what
