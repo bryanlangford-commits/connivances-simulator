@@ -117,3 +117,6 @@ Newest first. Each line: the ruling, then where it lives in the build.
   15%; a failure returns half the lock. (UE handoff question V1.)
 - **Venture fate is seeded:** the roll comes from the lord's profile, the venture, chapters won and how often that
   venture has been backed, so reloading a save and backing it again gives the same fate. Built. (UE question V2.)
+- **No bare attack orbs on cards:** a lone 🟡/🔴/⚪ in rules text (War Drums, the walls' Siege damage, Siegeman,
+  Granary, the soldiers' camp) now renders as ⚔ plus the type word (Creature / Siege / Morale), the same as
+  "⚪ ATK" already did. Players can't read a colored dot. Renderer only (Godot `card_view.gd`); `cards.json` unchanged.
