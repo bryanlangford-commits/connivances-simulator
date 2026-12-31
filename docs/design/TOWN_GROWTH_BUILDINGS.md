@@ -169,6 +169,9 @@ an engineering estimate; engineering should confirm):
 
 Recommendation: build Cups + Higher or Lower + the Puppet Booth first.
 
+**2026-12-31: three new booths BUILT for testing from `CARNIVAL_GAMES_v2.md`** (Liar's Omens, Corran's Bridge,
+the Augur's Duel, paid from one shared Fair Purse). That doc supersedes this table's ranks 2 to 4.
+
 **Omen Lock verdict: cut it from the town. Do not rework it into a booth.** It is a 6-10 turn
 match, not a two-minute game. Your 2026-11-28 triage already said not to force tumbler minigames.
 Remove the Town row (one line). Keep the `omen_lock` mode code parked in the repo as the

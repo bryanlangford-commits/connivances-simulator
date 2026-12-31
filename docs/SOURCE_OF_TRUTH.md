@@ -31,7 +31,7 @@ The HTML simulator is a frozen proof of concept. It is not a reference for curre
 | Meta progression | `design/META_PROGRESSION_AND_CAMPAIGNS.md` | Master spec for profiles, Standing, campaigns. |
 | Campaign story | `design/narrative/CAMPAIGN_STORY_BIBLE.md`, `design/narrative/JOURNEY_SCRIPT.md` | Bryan owns canon; lore-keeper guards it. |
 | World and lore | `design/WORLD_AND_LORE_REFERENCE.md` | |
-| Town buildings and Carnival | `design/TOWN_GROWTH_BUILDINGS.md` | Augur's Cups now pays capped Standing (section 4). |
+| Town buildings and Carnival | `design/TOWN_GROWTH_BUILDINGS.md` | Augur's Cups now pays capped Standing (section 4). Three new booths BUILT for testing 2026-12-31 from `design/CARNIVAL_GAMES_v2.md`. |
 | Bulletin Board | `design/BULLETIN_BOARD_RANDOMIZATION.md` | |
 | Fishing | `design/FISHING_V3_SPEC.md` | Earlier fishing docs are history. |
 | Economy (meta) | `design/economy/` | economy-designer's folder. The Shoppes are gone (section 4). |
@@ -128,3 +128,21 @@ Newest first. Each line: the ruling, then where it lives in the build.
   (replaces "scrubbed raw and terrified").
 - **Rose is now Airy:** the augur who recruits Falla. Chapter title "Airy of the Augurs" (was "Rose of the Aerie").
   Bryan's original outline in `source_docs/` is left as written.
+- **Carnival: three new booths built for testing** (Bryan's overnight ask, "2-3" mind games): Liar's Omens (liar's
+  dice vs Nan Gorse), Corran's Bridge (draw dominoes vs Master Corran; he names Kelvan only after the Kelvan's
+  Bridge chapter), The Augur's Duel (two-sided Bulls and Cows vs Mistress Vey, with the Shift). All three pay from
+  ONE shared Fair Purse of 4 Standing that refills each won chapter, keep a best score, and give a one-time Lodge
+  prize. Spec `design/CARNIVAL_GAMES_v2.md`. Open for Bryan: keep all three or two; shared purse vs one each;
+  is the Kelvan line too tender; open all at once or one at a time. Godot `83a708c`.
+- **Challenges built (first pass):** "GAME MODES" is now "CHALLENGES" (Play with Friends under "WITH FRIENDS").
+  Each mode is a tier ladder (Apprentice, Journeyman, Veteran, Champion, Legend), each tier opened by clearing the
+  one below; first clear pays more than repeats; Legend pays a Hunter's Lodge trophy; 13 achievements with wearable
+  titles. Today's standalone Creeping Doom = Journeyman; the Your Journey Creeping Doom is untouched. Solo monster
+  powers roll only from the powers that already work solo. Spec `design/CHALLENGES_AND_ACHIEVEMENTS.md` (data
+  in Godot `data/challenges.json`). Godot `5be5789`.
+- **Held for Bryan (not changed):** the vs-AI Duel still pays half your VP every game (the design lead calls it
+  the best farm in the game and suggests half-VP for Play with Friends only); The Long Winter Journeyman still
+  pays 10 a win (the spec suggests 6 for repeats).
+- **Monster healing power (idea logged, not built):** Bryan's "monsters heal other monsters" for hero fights.
+  pve-pressure-designer's spec `design/MONSTER_HEALER_POWER.md` (a telegraphed helper beast; name clash with
+  "Hedge-Mender" goes to lore-keeper).
