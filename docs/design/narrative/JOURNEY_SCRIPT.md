@@ -202,7 +202,7 @@ The orders choose their initiates: Falla goes to the augurs, Laere to the conjur
 
 Seven years since you first stood on this shore, my lord, and Theipeann has its first Choosing Day.
 
-The great orders hold one in every town that has their halls: a fair, with banners and food and music, where the children are shown to the Warriors, the Builders, the Augurs and the Conjurers, and the orders choose who they will teach. The orders take them young, at five, the way they always have. The square is full of stalls. Jaord has three of them. Every child in town is scrubbed raw and terrified.
+The great orders hold one in every town that has their halls: a fair, with banners and food and music, where the children are shown to the Warriors, the Builders, the Augurs and the Conjurers, and the orders choose who they will teach. The orders take them young, at five, the way they always have. The square is full of stalls. Jaord has three of them. Every child in town is in their best clothes, hair combed flat, too nervous to eat.
 
 The Conjurers always close the day with a demonstration, a small summoning to dazzle the crowd. This year's conjurer is young and nervous, and the thing she has called up out of the air is not small, and it is not staying in her circle.
 
@@ -219,28 +219,28 @@ When the Uncalled Thing came down over the square, every adult ran. One child di
 
 The Conjurers took Laere's name that evening. The old keeper of their house asked the boy where he had learned that word, and Laere said, from a book. The keeper did not ask which book.
 
-And one more thing. Jaord's girl, Falla, made her father move his biggest stall an hour before the summoning began. She said the sky over that corner looked wrong. The Thing came down on exactly that corner. An augur called Rose was standing close enough to hear her say it.
+And one more thing. Jaord's girl, Falla, made her father move his biggest stall an hour before the summoning began. She said the sky over that corner looked wrong. The Thing came down on exactly that corner. An augur called Airy was standing close enough to hear her say it.
 
-### Two Apprentices · Chapter 2: Rose of the Aerie
+### Two Apprentices · Chapter 2: Airy of the Augurs
 
-Rose of the Augury Mages came to Jaord's door the morning after Choosing Day, my lord, and asked for his daughter.
+Airy of the Augury Mages came to Jaord's door the morning after Choosing Day, my lord, and asked for his daughter.
 
-The augurs train their initiates at the High Aerie, on the sea cliffs a day's ride north, where the great birds nest. Jaord cried. Mira did not, until the cart was out of sight. Falla, five years old, sat up front beside Rose and asked her questions about birds the whole way out of the square.
+The augurs train their initiates at the High Aerie, on the sea cliffs a day's ride north, where the great birds nest. Jaord cried. Mira did not, until the cart was out of sight. Falla, five years old, sat up front beside Airy and asked her questions about birds the whole way out of the square.
 
-The cliff path to the aerie crosses the old rope bridge over the Gull Cut, and lately something has been taking goats off the ledges there. Rose asked for an escort as far as the bridge. You said you would see them across it yourself.
+The cliff path to the aerie crosses the old rope bridge over the Gull Cut, and lately something has been taking goats off the ledges there. Airy asked for an escort as far as the bridge. You said you would see them across it yourself.
 
-- **Goal:** See Rose and Falla safely across the Gull Cut.
+- **Goal:** See Airy and Falla safely across the Gull Cut.
 - **Lose:** If the rope bridge is cut, the aerie road is lost.
 - **Tip:** Cliff stalkers hit hard and the ravens keep pecking at the ropes. A short, sharp fight.
 - **Encounter:** defend The Gull Cut Bridge (15); Cliff Stalker (12 HP, Creature); Cliff Raven (7 HP, any); Cliff Raven (7 HP, any, arrives turn 3). Win: fell them all.
 
 **The High Aerie**
 
-On the far side of the Gull Cut, Rose took Falla's hand and walked her the last mile to the aerie gate, and you watched them go.
+On the far side of the Gull Cut, Airy took Falla's hand and walked her the last mile to the aerie gate, and you watched them go.
 
-Halfway there, the girl stopped, turned, and looked back at you across the gorge. Rose told me later what she said: "He will be sad soon. Somebody near him." Rose asked her who. Falla said she did not know, only that it was near the water.
+Halfway there, the girl stopped, turned, and looked back at you across the gorge. Airy told me later what she said: "He will be sad soon. Somebody near him." Airy asked her who. Falla said she did not know, only that it was near the water.
 
-Rose wrote it in her book, the way augurs do. She told me she has written down a great many strange things in thirty years at the aerie. She said she has never once had to write down so many from a single child in a single day.
+Airy wrote it in her book, the way augurs do. She told me she has written down a great many strange things in thirty years at the aerie. She said she has never once had to write down so many from a single child in a single day.
 
 ### Two Apprentices · Chapter 3: Kelvan's Bridge
 
@@ -417,9 +417,9 @@ I gave it to him. I am not sure now why that bothers me.
 
 ### The Grace Master's Pupil · Chapter 2: A Friend at the Aerie
 
-Something is killing the rooks at the High Aerie, my lord. The augurs read the future in their birds, and every morning there are fewer of them on the cliffs. Rose came down herself to ask for your help.
+Something is killing the rooks at the High Aerie, my lord. The augurs read the future in their birds, and every morning there are fewer of them on the cliffs. Airy came down herself to ask for your help.
 
-Falla has a new friend there, Rose says. A stablehand named Tobin Reed, who came up to the aerie this spring to tend the great birds. He is kind to her, and funny, and he listens to her visions when the other initiates laugh. Rose is glad of it. The girl has been lonely.
+Falla has a new friend there, Airy says. A stablehand named Tobin Reed, who came up to the aerie this spring to tend the great birds. He is kind to her, and funny, and he listens to her visions when the other initiates laugh. Airy is glad of it. The girl has been lonely.
 
 Tobin found the first dead rooks, and he knows the cliffs. He will guide you to the nests. The things killing the birds climb the rock at night.
 

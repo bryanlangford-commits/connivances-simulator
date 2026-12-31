@@ -120,3 +120,11 @@ Newest first. Each line: the ruling, then where it lives in the build.
 - **No bare attack orbs on cards:** a lone 🟡/🔴/⚪ in rules text (War Drums, the walls' Siege damage, Siegeman,
   Granary, the soldiers' camp) now renders as ⚔ plus the type word (Creature / Siege / Morale), the same as
   "⚪ ATK" already did. Players can't read a colored dot. Renderer only (Godot `card_view.gd`); `cards.json` unchanged.
+
+### 2026-12-31
+- **Unlock notes say where to go:** "Opens once you finish the "X" story in Your Journey" (or "quest on the
+  Bulletin Board"), never a bare chapter title.
+- **Choosing Day line:** "Every child in town is in their best clothes, hair combed flat, too nervous to eat."
+  (replaces "scrubbed raw and terrified").
+- **Rose is now Airy:** the augur who recruits Falla. Chapter title "Airy of the Augurs" (was "Rose of the Aerie").
+  Bryan's original outline in `source_docs/` is left as written.

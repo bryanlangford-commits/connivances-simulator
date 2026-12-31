@@ -25,7 +25,7 @@ betrays you, "the tool that saves becomes the weapon") are the mechanical echo o
 - **Falla** (canonical spelling, no H; the `falla` card art file keeps its name). An **Augury** initiate,
   daughter of the merchant Jaord. Her gift: she reads and CHANGES the **Auspice** to bend a moment to
   advantage. In-world this IS the game's Auspice mechanic, personified. She sees portents/visions; a
-  hidden society appears in candlelit visions. Recruited into the Augury order by **Rose**.
+  hidden society appears in candlelit visions. Recruited into the Augury order by **Airy**.
 - **Laere** (also spelled **Leare**). Falla's best friend, of the **Conjurer** order. Third-born of a
   family of scribes; an autodidact savant of the kingdom's knowledge. Summoned a great bird from
   forbidden old texts, something few Conjurers ever manage. Embodies the Conjurer order (summoning).
