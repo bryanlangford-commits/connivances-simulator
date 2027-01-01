@@ -157,3 +157,5 @@ Newest first. Each line: the ruling, then where it lives in the build.
   Sims (Godot AI mirrors): first vs second player about 48 to 52, about 2.2 flips per rise, about 6.7 lead changes
   a game. Open for Bryan: spec section 14 (heaviest booth at the fair? star told in game 1? sphinx = riddles? Idra
   Fenn for lore-keeper; prize too hard?).
+- **Necromancer (`a8`) gives +3 Influence, up from +2** (Bryan). Its Augury anthem is unchanged. Cost stays 5 Influence + 1 Food.
+- **Keep Airy** as the augur's name (Bryan, 2027-01-01); no second rename.
