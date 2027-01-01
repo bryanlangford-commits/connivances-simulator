@@ -31,7 +31,7 @@ The HTML simulator is a frozen proof of concept. It is not a reference for curre
 | Meta progression | `design/META_PROGRESSION_AND_CAMPAIGNS.md` | Master spec for profiles, Standing, campaigns. |
 | Campaign story | `design/narrative/CAMPAIGN_STORY_BIBLE.md`, `design/narrative/JOURNEY_SCRIPT.md` | Bryan owns canon; lore-keeper guards it. |
 | World and lore | `design/WORLD_AND_LORE_REFERENCE.md` | |
-| Town buildings and Carnival | `design/TOWN_GROWTH_BUILDINGS.md` | Augur's Cups now pays capped Standing (section 4). Three new booths BUILT for testing 2026-12-31 from `design/CARNIVAL_GAMES_v2.md`. |
+| Town buildings and Carnival | `design/TOWN_GROWTH_BUILDINGS.md` | Augur's Cups now pays capped Standing (section 4). Three new booths BUILT for testing 2026-12-31 from `design/CARNIVAL_GAMES_v2.md`; The Turning Sky BUILT 2027-01-01 from `design/CARNIVAL_ORIGINAL_GAME.md`. |
 | Bulletin Board | `design/BULLETIN_BOARD_RANDOMIZATION.md` | |
 | Fishing | `design/FISHING_V3_SPEC.md` | Earlier fishing docs are history. |
 | Economy (meta) | `design/economy/` | economy-designer's folder. The Shoppes are gone (section 4). |
@@ -146,3 +146,14 @@ Newest first. Each line: the ruling, then where it lives in the build.
 - **Monster healing power (idea logged, not built):** Bryan's "monsters heal other monsters" for hero fights.
   pve-pressure-designer's spec `design/MONSTER_HEALER_POWER.md` (a telegraphed helper beast; name clash with
   "Hedge-Mender" goes to lore-keeper).
+
+### 2027-01-01
+- **The Turning Sky built for testing** (Bryan: an original game "90% unique", in the spirit of tiles, dominoes,
+  Quoridor, Othello or a crafty sphinx). design-lead's pick from five ideas: lay omen tiles on a 5x5 field; a
+  public sky wheel turns after every tile, and the rising omen's tiles take their enemy neighbors for whoever owns
+  them then. Keeper Old Idra Fenn (almanac-maker, riddles hint at a hidden double-value star omen). Pays from the
+  shared Fair Purse; prize `sky_prize` (Idra's Brass Sky-Wheel) for winning game 3 with its star named. Spec
+  `design/CARNIVAL_ORIGINAL_GAME.md`. Not built yet: the "she remembers you" titles, flip tweens, booth art.
+  Sims (Godot AI mirrors): first vs second player about 48 to 52, about 2.2 flips per rise, about 6.7 lead changes
+  a game. Open for Bryan: spec section 14 (heaviest booth at the fair? star told in game 1? sphinx = riddles? Idra
+  Fenn for lore-keeper; prize too hard?).
