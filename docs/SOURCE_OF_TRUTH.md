@@ -181,3 +181,33 @@ Newest first. Each line: the ruling, then where it lives in the build.
   the Aviary cost if needed, but players buy their cards. Fishing stays for now. Warriors keep their rally design
   (Footman x3, Vanguard, War-Captain); Bryan will play it as is before any warrior change. The direction stays HP
   reduction scaled toward the mid game.
+
+### 2027-01-02
+
+- **Sundering Stone: the Minotaur Captain is Enduring** (Bryan): he keeps his wounds between turns, so the first
+  combat lesson teaches both foe types side by side (raiders one strike, the boss Enduring). The tutorial text now
+  names and explains Enduring, and the Castle primer calls its fortress Enduring "like the Minotaur Captain"
+  instead of "only hero quests carry damage". BUILT (Godot `ward_stone.gd`, `table.gd` primers).
+- **Sundering Stone: three raiders, not four** (Bryan: "a tough fight for a new player"). Purple developer notes on
+  the board now teach "one strike" on a raider's tile and "Enduring" on the Captain's. BUILT.
+- **Enduring shown everywhere it applies** (Bryan): the Castle's Wall Line, Golem and Keep and the Treant carry the
+  keyword on their tiles and cards; Enduring foes read "any ATK wounds it" instead of "need N ATK". The Castle
+  briefing and primer no longer call it a "hero quest". BUILT.
+- **Ravens (Dark Portents ch. 2) are one strike** (Bryan): use it or lose it, three ravens instead of four, each
+  living raven hits the terraces for 1. Built as a per-beast `one_strike` flag in `cave_base.gd`. Raven HP
+  dropped to 3 and the Matriarch to 5, each +/- 1 (Bryan; bot: 13% win at the old 4/7, 36 to 42% at 3/5). BUILT.
+- **Names** (Bryan): "Bulletin Board" is now **Side Quests** in every player-facing line; the Summoner's Plight's
+  defended card is **Theipeann**, not "Town", and the Treant "marches toward Theipeann"; the first chapter's coach
+  says "Hiring Fair", not "Market". The Treant's battering now shows in the game log. BUILT.
+- **Text fixes** (Bryan): the Giving Tree is "the living symbol of your people's vitality"; Dark Portents ch. 1's
+  letter is shortened to "a note from the King ... thanks for your efforts in settling the wilds of Theipeann." BUILT.
+- **Hunter send cue** (Bryan): while a Hunter send is unspent, every played card wears a bow badge, and the
+  "This turn" label reads "Send to Legend". BUILT.
+- **Oracle art**: the Oracle (a1) and Soothsayer (a4) have always shared one painting; the Oracle is owed new art
+  (owed-art sheet Batch H).
+- **Open, later:** Falla's Unheard reads confusing for new players; revisit her secondary ability under the same
+  rules (ride existing harms, never invent penalties). Not now.
+- **Open, for Bryan:** DEF cards in quests. design-lead's options and recommendation:
+  `design/DEF_CARDS_IN_QUESTS_OPTIONS.md` (a per-foe "Grip" for harassers plus filtering DEF cards out of fairs
+  where nothing strikes permanents). Nothing built.
+
