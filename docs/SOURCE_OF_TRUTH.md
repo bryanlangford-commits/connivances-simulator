@@ -176,3 +176,8 @@ Newest first. Each line: the ruling, then where it lives in the build.
 - **Card Power rulings** (Bryan): Deck Power stays hidden (not on Your Deck); 0 is a legal rating, starters 0 by
   rule; Your Spell Book 4, or 5 with Deeper Reading or an ATK inscription; Brood j1 and Armored Hound j2 5 to 3.
   BUILT (Godot `card_power`, `spellbook_power`, `deck_power` average, `test_deck_power_v153`).
+- **Early-ATK gap: no freebies** (Bryan, on `design/ATK_GAP_BOT_RESULTS_2027-01-01.md`): no lent allies and no free
+  card per chapter (maybe one per finished quest line). The Aviary is how a lord grows the deck: raise rewards or cut
+  the Aviary cost if needed, but players buy their cards. Fishing stays for now. Warriors keep their rally design
+  (Footman x3, Vanguard, War-Captain); Bryan will play it as is before any warrior change. The direction stays HP
+  reduction scaled toward the mid game.
