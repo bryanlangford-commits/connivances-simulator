@@ -159,3 +159,11 @@ Newest first. Each line: the ruling, then where it lives in the build.
   Fenn for lore-keeper; prize too hard?).
 - **Necromancer (`a8`) gives +3 Influence, up from +2** (Bryan). Its Augury anthem is unchanged. Cost stays 5 Influence + 1 Food.
 - **Keep Airy** as the augur's name (Bryan, 2027-01-01); no second rename.
+- **Quest foe types** (Bryan): MINION = one strike, use it or lose it; BOSS = carry-over damage. Each foe is tagged. Creeping
+  Doom and PvP portal monsters are one strike too, but "minion" does not fit them; naming is open. First clears stay
+  fixed and authored; replays scale (linear progression floor, player-chosen tier, small capped deck nudge); monster
+  damage to objectives is unchanged by tier. Later: a quest area as a container of random fights and treasure. Spec in
+  progress: `design/QUEST_COMBAT_AND_REPLAY_SPEC.md` (pve-pressure-designer).
+- **Deck power = the average Card Power** (sum / card count), starter cards at 0 (Bryan). Companion spec in progress:
+  `design/cards/DECK_STRENGTH_MEASURE.md` (tcg-designer).
+- **Owl Familiar (`j11`) rated like Familiar (`j3`)**: rare, Power 4 (Bryan). It is a regular conjuration.
