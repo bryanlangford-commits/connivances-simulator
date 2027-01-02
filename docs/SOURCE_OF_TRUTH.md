@@ -167,3 +167,12 @@ Newest first. Each line: the ruling, then where it lives in the build.
 - **Deck power = the average Card Power** (sum / card count), starter cards at 0 (Bryan). Companion spec in progress:
   `design/cards/DECK_STRENGTH_MEASURE.md` (tcg-designer).
 - **Owl Familiar (`j11`) rated like Familiar (`j3`)**: rare, Power 4 (Bryan). It is a regular conjuration.
+- **Quest combat spec rulings** (Bryan, on `design/QUEST_COMBAT_AND_REPLAY_SPEC.md` section 11): keyword **Enduring**;
+  set pieces Enduring; tiers Journeyman / Veteran / Champion; returns on the Bulletin Board (max 2, unlock after one
+  more quest line); no Journey replays yet; a return is a bespoke chapter in the area as a container, not a rerun of
+  the line; living foes deal the damage and arrivals show a turn early; blows may vary by creature and show on the
+  card; extra strikers count as damage unchanged; nudge reads Strike, upward only, built but off; Long Winter
+  unchanged for now. Not built.
+- **Card Power rulings** (Bryan): Deck Power stays hidden (not on Your Deck); 0 is a legal rating, starters 0 by
+  rule; Your Spell Book 4, or 5 with Deeper Reading or an ATK inscription; Brood j1 and Armored Hound j2 5 to 3.
+  BUILT (Godot `card_power`, `spellbook_power`, `deck_power` average, `test_deck_power_v153`).

@@ -9,6 +9,27 @@ exists. Code citations are to the Godot oracle, branch `onboarding`, at
 Companion doc: `docs/design/cards/DECK_STRENGTH_MEASURE.md` (tcg-designer, in progress) owns how deck strength
 is measured. This spec only says what it needs from that measure (section 5.4).
 
+## Bryan's rulings on section 11 (2027-01-01)
+
+These win over anything below that disagrees.
+
+1. Keyword **Enduring** for foes whose wounds stay. One strike stays the unmarked default.
+2. Set pieces stay **Enduring**.
+3. Replay tiers use the Challenges words: **Journeyman / Veteran / Champion** (not Normal / Hard / Heroic).
+4. Returns are posted on the Bulletin Board, at most 2 at a time, unlocked once one more quest line is finished.
+5. Journey chapters are **not** replayable yet.
+6. **A return is not a rerun of the quest line.** The area becomes a container with bespoke return chapters (for
+   example "Giant rats have moved into the Owlbear Cave", "The Magic Forest is glowing"). This pulls section 7
+   forward: the container IS the replay model, scaled by the section 5 floor and tier.
+7. Yes to both first-clear fixes (living foes deal the damage; arrivals show a turn early). Also: different
+   creatures may hit for different amounts, and a foe's blow should be shown on its card.
+8. Extra strikers on higher tiers count as "damage unchanged" (no single hit grows).
+9. The deck nudge reads **Strike**, only goes up, and is built but switched off.
+14. Long Winter's Risen stay as they are for now.
+
+Card-side rulings (Deck Power hidden, 0 legal, Spell Book 4/5, j1 and j2 at 3) are in
+`cards/DECK_STRENGTH_MEASURE.md`.
+
 ---
 
 ## 0. The short version

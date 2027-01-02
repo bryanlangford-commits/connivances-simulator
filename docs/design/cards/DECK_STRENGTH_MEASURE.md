@@ -8,6 +8,15 @@ ruling: average, not sum).
 
 All code citations are the Godot oracle, `C:\Work\claude code\Connivances_Godot\connivances`, branch `onboarding`.
 
+## Bryan's rulings (2027-01-01)
+
+- The HP nudge reads **Strike**, only goes up, and ships switched off.
+- **Deck Power stays hidden.** Do not show it on the Your Deck screen (obfuscated); it is an internal measure.
+- **0 is a legal rating**, and starters are 0 by rule. BUILT: `card_power()` in `scripts/meta_progress.gd`.
+- **Your Spell Book** rates 4, or 5 with Deeper Reading or an ATK inscription. BUILT: `spellbook_power()`.
+- **Brood j1 and Armored Hound j2** re-rated 5 to 3. BUILT in `data/shop_economy.json`.
+- `deck_power()` now returns the average (a float). BUILT, test `tests/test_deck_power_v153.gd`.
+
 ## The short version
 
 We keep two numbers, because they answer two different questions.
